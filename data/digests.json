@@ -1467,6 +1467,87 @@
         "Pushary Calls식 \"승인 요청 → 푸시 → 놓치면 전화\" 에스컬레이션을 sdlc-runner의 인간 승인 게이트에 — 장시간 실행되는 에이전트 파이프라인에서 승인 대기로 멈추는 시간을 줄이고, 누가 언제 승인했는지 기록을 감사 로그로 남기는 패턴. hermes 장시간 작업·Kubespray 배포와 직결.",
         "Ploid식 \"20억 프로필을 MCP로\"를 CTI·AI 보안 관점에서 — 에이전트가 사람을 DB처럼 검색하는 시대의 공격 표면(소셜 프로필 병합 → 피싱·소셜 엔지니어링 정찰 자동화)과 방어(노출 최소화·삭제권)를 AI 보안 글·강의 소재로. gpyou식 재고 통합은 homelab GPU 실험(RTX 4070 Ti 로컬 서빙 vs 클라우드 대여 손익분기) 비용 최적화 참고용으로."
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "theme": "\"에이전트가 일하는 시대의 검증·승인·관측 인프라\"가 한꺼번에 — GrayPass(행동 직전 본인 확인), airoom(에이전트 컨트롤룸), Tallhorn(DB 쓰기 전 승인), Dex Telemetry(파이프라인 관측), Superrelay(에이전트 행동 승인+고객 확인), gutcheck(판단 전 증거 대조)까지. 어제 \"승인·호출·기억·조달\"에서 오늘은 \"검증·승인·관측\"으로.",
+      "products": [
+        {
+          "name": "Superrelay",
+          "rank": "#4",
+          "url": "https://www.producthunt.com/products/superrelay",
+          "tagline": "",
+          "summary": "여러 앱의 채팅·이메일·WhatsApp·Slack·인앱 문의를 한 인박스로 — 티켓 수가 아닌 제품·좌석 기준 과금.",
+          "pain": "앱이 여러 개면 지원 채널이 흩어지고, 티켓당 과금은 규모가 클수록 부담이 됨.",
+          "idea": "AI 에이전트가 출처 문서를 인용해 답변 + QA 점수·문서 공백 로그, 고객 확인 후 승인된 액션만 실행, CLI/REST/MCP로 코딩 에이전트가 실제 티켓을 읽고 버그를 고침. 헬프센터 GitHub 동기화.",
+          "notes": []
+        },
+        {
+          "name": "Dex Telemetry",
+          "rank": "#6",
+          "url": "https://www.producthunt.com/p/dex-by-exmergo/dex-by-exmergo",
+          "tagline": "",
+          "summary": "\"분석용 오픈소스 Datadog\" — dbt + Elementary 기반 데이터 파이프라인 관측, 에이전트용 규칙·컨텍스트 내장.",
+          "pain": "파이프라인이 제시간에 돌고 테스트를 통과해도 잘못된 숫자를 내놓을 수 있음 — 분석을 감시하는 것은 아무도 없음.",
+          "idea": "모든 실행 기록 + 실패 1회→인시던트 오픈/2회 통과→종료, \"기록 없음은 통과가 아님\", maintain diagnose가 원인(늦게 도착한 소스 행 등)을 짚고 영향 받는 메트릭을 지목, 수정은 승인 후 plan으로만. 데이터는 웨어하우스·레포 안에만 머물고 Exmergo로 전송 없음. Apache 2.0.",
+          "notes": []
+        },
+        {
+          "name": "GrayPass",
+          "rank": "#7",
+          "url": "https://www.producthunt.com/products/graypass",
+          "tagline": "",
+          "summary": "로그인 이후, 민감한 행동 직전에 \"지금 조종하는 게 누구인지\" 검증 — 타이핑·움직임 기반 Brainprint.",
+          "pain": "로그인은 입장만 증명하고 세션은 로그아웃까지 신뢰됨 — AI 에이전트나 타인이 로그인된 계정을 몰고 가도 모든 요청이 본인처럼 보임.",
+          "idea": "타이핑·움직임·스크롤 타이밍만 학습(입력 내용은 수집 안 함), 민감 행동 직전 100ms 내 서명된 결정(allow/재검증/hold/deny), 결정은 해당 행동에만 유효해 재사용 불가. $66K MRR, 90만+ 세션 관측(메이커 주장). YC F26.",
+          "notes": []
+        },
+        {
+          "name": "NOVA",
+          "rank": "#8",
+          "url": "https://www.producthunt.com/products/nova-26",
+          "tagline": "",
+          "summary": "AI 빌드 이후의 호스팅·도메인·검색/AI 검색 노출·버전·팀 협업까지 한 곳에서, 개발자 인계는 CLI 한 명령.",
+          "pain": "AI가 사이트를 지어줘도 호스팅·도메인·SEO·AI 검색 노출은 따로 챙겨야 하고, 개발자가 합류하면 처음부터 다시 만드는 경우가 많음.",
+          "idea": "원클릭 배포+도메인·HTTPS, 검색 건강 점수+수정안·AI 어시스턴트 언급 여부 확인, 모든 변경 버전 저장·원클릭 복원, nova pull/push로 대화 기록까지 통째로 개발자 터미널에 인계. 160+ 모델, 하루 40크레딧 무료.",
+          "notes": []
+        },
+        {
+          "name": "airoom",
+          "rank": "#9",
+          "url": "https://www.producthunt.com/products/airoom",
+          "tagline": "",
+          "summary": "Claude Code 세션을 방·책상 비유로 보여주는 오픈소스 컨트롤룸 — 누가 일하는지·기다리는지·막혔는지 한눈에.",
+          "pain": "Claude Code 세션 여러 개를 터미널 여기저기서 돌리면 승인 대기 중인 세션을 못 찾고 작업이 멈춤.",
+          "idea": "책상별 채팅·원클릭 중단, 명령을 한 건씩 눈앞에서 승인, 에이전트가 쓰는 내장 브라우저로 앱을 직접 클릭·입력하며 지켜봄, 리드+크루 병렬(각자 git worktree), 잘 된 작업은 플레이북으로 저장해 재실행. Apache 2.0, 로컬 실행, 계정·텔레메트리 없음, Mac(Windows 베타).",
+          "notes": []
+        },
+        {
+          "name": "Tallhorn",
+          "rank": "#15",
+          "url": "https://www.producthunt.com/products/tallhorn",
+          "tagline": "",
+          "summary": "네이티브 macOS MongoDB 클라이언트 — 내장 MCP 서버로 에이전트 DB 접근, 쓰기는 기본 승인 대기.",
+          "pain": "MongoDB 작업은 셸·JSON 에디터·에이전트가 따로 놀고, 에이전트에게 DB 접근을 주면 쓰기가 통제 없이 나감.",
+          "idea": "테이블·트리·JSON 브라우징 + 스테이지별 파이프라인 미리보기, explain plan을 평문으로, 변경 필드만 정확히 기록, MCP 서버는 연결별 규칙 하에 동작하고 모든 에이전트 쓰기는 기본 승인 대기. 무료, Pro $29.99 일회성(대시보드+에이전트).",
+          "notes": []
+        },
+        {
+          "name": "gutcheck",
+          "rank": "#17",
+          "url": "https://www.producthunt.com/products/gutcheck-2",
+          "tagline": "",
+          "summary": "Claude Code 안에서 아이디어를 인터넷 증거와 대조해 verdict를 내리는 연구원 — /gutcheck 한 줄이면 조사 계획→실시간 신호→결론.",
+          "pain": "아이디어 수요를 확인하려면 Trends·Reddit·뉴스·앱스토어를 일일이 뒤져야 하고 결국 감으로 결정하게 됨.",
+          "idea": "verdict를 확신도와 함께 먼저 제시 + 반대 논거 + 이번 주 할 일, 증거는 출처와 함께, API 키 없이 시작·로컬 실행, 사안 크기에 따라 조사 깊이 조절. 무료·오픈소스(MIT). 한계: Reddit 무료 피드 종료로 Reddit 검색은 본인 API 키 필요.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "GrayPass식 \"민감한 행동 직전 검증 + 서명된 결정\"을 sdlc-runner의 위험 액션 게이트로 — 에이전트가 배포·시크릿 변경·외부 발송 같은 되돌리기 어려운 행동을 하기 직전, \"이 행동이 승인된 범위인가\"를 서명된 결정으로 남기면 감사 추적이 됨. hermes 장시간 작업·Kubespray 배포의 human-in-the-loop와 직결.",
+        "Dex Telemetry식 \"실패 1회→인시던트 오픈, 2회 통과→종료, 기록 없음은 통과가 아님\" 규칙을 sdlc-runner·관측 툴의 파이프라인 상태 판정에 — CI·배포·평가 파이프라인이 \"조용히 성공\"한 것처럼 보이는 경우를 없애고, 원인 진단(늦게 도착한 소스·깨진 컬럼)까지 에이전트에게 맡기되 수정은 plan diff 승인 후에만. \"정확한 숫자를 내놓는가\"는 CTI 온톨로지·메트릭 작업과 같은 문제.",
+        "airoom식 \"방·책상\" 컨트롤룸 + Tallhorn식 \"에이전트 쓰기는 기본 승인 대기\"를 합쳐 hermes 멀티 에이전트 운영 화면으로 — 여러 Claude 세션이 병렬로 돌 때 누가 기다리는지·막혔는지 한 화면에, DB·파일 쓰기는 승인 큐에 모아서 한 번에 확인. Pushary Calls식 전화 에스컬레이션(어제)과 이어지는 \"승인 대기\" 문제의 다음 조각."
+      ]
     }
   ]
 }
