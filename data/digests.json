@@ -1902,6 +1902,97 @@
         "Friday의 \"태스크를 끝까지 — 계획→분산→검증→계속\" + withvibe의 \"배포 전 스페셜리스트 에이전트 리뷰 + 인간 승인\" + Squire의 \"되돌릴 수 없는 일 전엔 묻기\"를 agentic SDLC 오케스트레이터의 감독관 설계 패턴으로 — hermes가 여러 코딩 에이전트를 굴릴 때 네 터미널에 흩어진 에이전트 문제를 Friday식 감독관 + withvibe식 인간 게이트로 묶으면, \"끝내지 못하는 에이전트\"가 \"검증받고 끝내는 팀\"이 됨.",
         "HRun의 \"15MB Go 바이너리 + 로컬 SQLite + SSH 호스트 1클릭 런처\"를 연구실 K8s·homelab GPU 박스 운영 패턴으로 — 맥북·스튜디오 맥·GPU 박스에 흩어진 에이전트 세션을 한 콘솔에서 띄우는 경량 런처는 CK의 멀티머신 환경에 바로 적용 가능하고, withvibe의 공유 세션과 합치면 \"내 박스에서 팀이 같이 보는\" 개발 환경이 됨."
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "\"에이전트를 믿기 전에 검증하고, 돌리기 전에 격리하라\" — 에이전트 보증(Rook·AltaSec), 실행 격리(CreateOS Sandbox), 자율 실행(Wiro·Aera·pagent) 3축. Cursor→Grok Build 리브랜딩이 헤드라인.",
+      "products": [
+        {
+          "name": "Grok Build",
+          "rank": "",
+          "url": "https://www.producthunt.com/products/grok-build",
+          "tagline": "",
+          "summary": "Cursor의 코딩 제품이 Grok Build로 — 처음부터 다시 작성, 3–10배 빠르고 메모리 사용량 감소(메이커 주장).",
+          "pain": "AI 코딩 도구가 느리고 무거워졌고, 모델 접근이 파편화됨 — OpenAI는 8월 공급 중단 통보를 12월 2일 번복하고 GPT-6 계열을 Grok Build 안에 유지하기로 함.",
+          "idea": "SpaceX와 Cursor의 코딩 제품을 Grok Build 브랜드로 통합, Agents Window·웹앱 재구축, 터미널에서 서드파티 모델 사용, 공유 Projects·Tasks.",
+          "notes": []
+        },
+        {
+          "name": "Rook for Agent Assurance",
+          "rank": "",
+          "url": "https://www.producthunt.com/products/lambdatest",
+          "tagline": "",
+          "summary": "에이전트가 \"했다고 말한 것\"이 아니라 실제로 바꾼 파일·기록·도구를 검증하는 에이전트 보증 플랫폼(TestMu AI, 구 LambdaTest).",
+          "pain": "에이전트가 코드·CRM·라이브 시스템을 건드는데 검증은 에이전트 자신의 로그에 의존 — 에이전트가 쓴 로그를 읽는 셈이라 \"리드 자격 확인하고 영업에 배정했다\"면서 상태만 바꾼 경우를 못 잡음.",
+          "idea": "코드·스펙을 읽어 테스트 케이스 자동 작성, 실제 에이전트를 실행해 건드린 파일·기록·도구 대조, 매 실행 프롬프트 인젝션·탈옥·데이터 유출 공격을 OWASP·MITRE ATLAS에 매핑, 확인 못한 항목은 \"Unable to Verify\"로 합격률에서 제외, CLI(npm/brew)로 CI 게이트.",
+          "notes": []
+        },
+        {
+          "name": "AltaSec",
+          "rank": "#18",
+          "url": "https://www.producthunt.com/products/altasec",
+          "tagline": "",
+          "summary": "AI 챗·음성 에이전트용 품질·보안 테스트 및 벤치마킹 통합 플랫폼.",
+          "pain": "전통적 소프트웨어 테스트는 맥락·언어·도구 접근에 따라 달라지는 에이전트 행동을 못 잡음 — 틀린 답변, 민감 정보 노출, 악성 지시 따르기, 도구 오용이 배포 후에야 드러남.",
+          "idea": "프롬프트 인젝션·데이터 유출 레드팀, 에이전트 행동·권한 평가, 유럽 언어권 대화 품질·일관성 벤치마크를 한 플랫폼에서. AI 기업·개발자·보안팀 대상, 아직 초기 단계로 현장 피드백 수집 중.",
+          "notes": []
+        },
+        {
+          "name": "CreateOS Sandbox OSS",
+          "rank": "",
+          "url": "https://www.producthunt.com/products/createos",
+          "tagline": "",
+          "summary": "신뢰할 수 없는 에이전트 작성 코드를 위한 하드웨어 격리 샌드박스 오픈소스 — Firecracker microVM + 커널 밖 eBPF egress 제어.",
+          "pain": "공유 커널 컨테이너에서 에이전트 코드를 돌리면, 코드가 뚫렸을 때 정책 우회가 가능 — 격리가 프로세스 경계에 머무름.",
+          "idea": "샌드박스마다 자기 게스트 커널(컨테이너 아님), egress allowlist를 샌드박스 밖 커널에서 eBPF로 강제(호스트·IP·CIDR), 약 30ms 기동, 초 단위 과금·egress $0, 2026년 6월 이후 샌드박스 260만 개 생성(메이커 주장), CLI·SDK·MCP 서버 제공.",
+          "notes": []
+        },
+        {
+          "name": "pagent",
+          "rank": "#5",
+          "url": "https://www.producthunt.com/products/pagent",
+          "tagline": "",
+          "summary": "A/B 테스트를 처음부터 끝까지 해주는 AI Experiment Engineer — 조사→변형 제작→실행→승자 배포→다음 계획.",
+          "pain": "A/B 도구에 돈 내는 상점도 월 1–2개 테스트만 돌림 — 디자이너·엔지니어 병목 + 승인 절차 때문. 테스트 도구를 로드한 DACH 상점의 38%는 테스트를 단 하나도 안 돌림.",
+          "idea": "개선 목표만 주면 사이트 자체 컴포넌트로 변형 제작·검증 후 테스트 실행, 승자 배포, 다음 테스트 계획 — 스크립트 태그 하나로 기존 테스트 도구 옆에서 동작(이주 불필요), 팀 승인 또는 autopilot, MCP로 Claude·ChatGPT·코딩 에이전트 연동. 672개 사이트에서 2,000+ 테스트, 방문자 1,600만+(메이커 주장).",
+          "notes": []
+        },
+        {
+          "name": "Wiro AI",
+          "rank": "#6",
+          "url": "https://www.producthunt.com/products/wiro-ai",
+          "tagline": "",
+          "summary": "AI 에이전트마다 자기 컴퓨터를 주는 플랫폼 — 광고·리뷰 답장·리스팅·영상 등 아웃소싱하던 반복 작업을 24/7 실행.",
+          "pain": "매주 반복되는 작업(광고 소재, 리뷰 답장, 상품 리스팅, 짧은 영상)은 모델이 있어도 사람이 앉아서 돌려야 함.",
+          "idea": "에이전트마다 회사 전용 프라이빗 포드에서 실제 소프트웨어 설치·브라우저 사용·연결된 도구에 로그인, 스케줄 작업으로 노트북 꺼져도 계속 동작, 채팅에서 에이전트 화면을 보고 직접 개입 가능, 1,000+ 모델을 하나의 API·SDK·MCP로. 에이전트 월 $5부터.",
+          "notes": []
+        },
+        {
+          "name": "Aera",
+          "rank": "#25",
+          "url": "https://www.producthunt.com/products/aera-browser",
+          "tagline": "",
+          "summary": "말만 하면 팀을 꾸려 실제 일을 끝내는 프로젝트 매니저 에이전트 — 워크플로우 조립·베이비시팅 없이.",
+          "pain": "1인 창업자는 팀을 고용할 여력이 없고, 기존 에이전트는 워크플로우를 직접 만들고 통합을 맞추고 계속 지켜봐야 해서 또 하나의 일이 됨.",
+          "idea": "할 일을 말하면 질문 몇 개 후 워크스페이스·팀·목표·일정을 만들고 자율 수행, 통합·MCP·API 불필요(사람처럼 웹페이지 직접 사용), 로그인은 Chrome에서 가져오고 에이전트는 자격증명을 못 봄(Keychain), 데이터는 기기 로컬에만 두고 추론은 모델 제공자에게 직접.",
+          "notes": []
+        },
+        {
+          "name": "ArcDemo",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/arcdemo",
+          "tagline": "",
+          "summary": "제품을 클릭해 보는 인터랙티브 데모로 바꾸는 도구 — 실제 고객 데이터 노출 없이.",
+          "pain": "구매자는 3분짜리 녹화 영상을 건너뛰거나 30분 콜 예약 대신 이탈하고, 실제 플로우로 워크스루를 만들면 화면의 고객 이름·숫자를 가리거나 앱이 바뀔 때마다 깨지는 가짜 데모 계정을 유지해야 함.",
+          "idea": "Chrome 확장으로 라이브 HTML 캡처 — 클릭이 곧 단계, 이름·숫자·문구를 직접 편집해 실제 고객 데이터는 외부로 안 나감. 스크린샷·녹화도 클릭형 데모로 변환, 핫스팟·툴팁·음성·분기·리드 폼, 조회 분석, Claude·ChatGPT MCP 연동.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Rook의 \"에이전트가 말한 게 아니라 실제로 바꾼 것을 검증 + Unable to Verify를 합격률에서 제외\"와 AltaSec의 \"프롬프트 인젝션·데이터 유출·도구 오용을 OWASP/MITRE ATLAS 매핑으로 매 실행 공격\"을 agentic SDLC의 릴리스 게이트로 — hermes가 굴리는 코딩 에이전트의 산출물을 CI에서 Rook식으로 검증하고 AltaSec식 레드팀을 에이전트 프롬프트·도구 권한에 돌리면, \"에이전트가 끝냈다\"가 \"증거로 검증됐다\"가 됨.",
+        "CreateOS Sandbox의 \"Firecracker microVM + 커널 밖 eBPF egress allowlist\"를 hermes·연구실 K8s의 에이전트 실행 격리 패턴으로 — 에이전트가 쓴 코드를 컨테이너가 아니라 microVM에서 돌리고 네트워크를 커널 밖에서 강제하면, 프롬프트 인젝션으로 에이전트가 뚫려도 유출 경로 자체가 막힘. homelab GPU 박스의 에이전트 세션에도 같은 격리 적용 가능.",
+        "pagent의 \"개선 목표만 주면 조사→변형 제작→실행→승자 배포→다음 계획\"과 Wiro의 \"에이전트마다 자기 컴퓨터 + 스케줄 24/7\"를 리뷰 답장·콘텐츠 자동화(소상공인 툴, OpenWorks 트랙)에 — 리뷰 답장 변형을 pagent식 실험 루프로 돌리고 Wiro식 전용 포드에서 스케줄 실행하면 \"한 번 만들어두고 손 놓는\" 게 아니라 \"계속 개선되는\" 자동화가 됨. Aera의 \"Chrome 키체인에서 로그인 가져오고 에이전트는 키를 못 봄\"은 이 흐름의 자격증명 처리 패턴으로 참고."
+      ]
     }
   ]
 }
