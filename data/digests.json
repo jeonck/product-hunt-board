@@ -1993,6 +1993,97 @@
         "CreateOS Sandbox의 \"Firecracker microVM + 커널 밖 eBPF egress allowlist\"를 hermes·연구실 K8s의 에이전트 실행 격리 패턴으로 — 에이전트가 쓴 코드를 컨테이너가 아니라 microVM에서 돌리고 네트워크를 커널 밖에서 강제하면, 프롬프트 인젝션으로 에이전트가 뚫려도 유출 경로 자체가 막힘. homelab GPU 박스의 에이전트 세션에도 같은 격리 적용 가능.",
         "pagent의 \"개선 목표만 주면 조사→변형 제작→실행→승자 배포→다음 계획\"과 Wiro의 \"에이전트마다 자기 컴퓨터 + 스케줄 24/7\"를 리뷰 답장·콘텐츠 자동화(소상공인 툴, OpenWorks 트랙)에 — 리뷰 답장 변형을 pagent식 실험 루프로 돌리고 Wiro식 전용 포드에서 스케줄 실행하면 \"한 번 만들어두고 손 놓는\" 게 아니라 \"계속 개선되는\" 자동화가 됨. Aera의 \"Chrome 키체인에서 로그인 가져오고 에이전트는 키를 못 봄\"은 이 흐름의 자격증명 처리 패턴으로 참고."
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "\"에이전트를 돌리기 전에 보고, 기억하고, 통제하라\" — 공유 메모리(Glen·Thren), LLM 게이트웨이(Otari), 에이전트 관측(Experiential Observability), 공급망 검증(sploithound) 4축. Mozilla AI의 오픈소스 게이트웨이 Otari가 #3.",
+      "products": [
+        {
+          "name": "Otari by Mozilla AI",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "tagline": "",
+          "summary": "Mozilla AI의 오픈소스 LLM 게이트웨이 — 에이전트·앱을 모든 모델(오픈웨이트·프론티어)에 하나의 API로 연결, 라우팅·예산·관측·팀 관리.",
+          "pain": "모델·프로바이더가 늘면서 라우팅·비용 추적·거버넌스가 각자 따로 — 여러 키·요금제·정책을 손으로 관리해야 함.",
+          "idea": "40+ 프로바이더를 단일 OpenAI 호환 엔드포인트로 통합, 사용량 추적·예산 통제·라우팅 정책·관측 내장, 오픈소스라 셀프호스팅 가능, 호스팅판 otari.ai도 제공. 코딩용 구독 $10부터(오픈웨이트 모델).",
+          "notes": []
+        },
+        {
+          "name": "Glen",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/glen",
+          "tagline": "",
+          "summary": "팀의 모든 에이전트를 위한 공유 메모리 — Claude Code·Codex·Cursor 세션 + Slack·GitHub·티켓·문서를 기록해 다음 프롬프트에 주입.",
+          "pain": "코딩 에이전트마다 컨벤션·결정을 매번 다시 설명 — 동료 에이전트가 이미 알아낸 게 자기 세션에만 갇힘.",
+          "idea": "세션·통합 기록을 공유 메모리로, 회상 시 평균 542토큰만 주입, 새 결정이 옛 결정을 덮으면 옛 것은 소환 중단, 회상 시 권한 체크(본인에게 허용된 것만), 프라이빗 모드 제외. 첫 15,000개 메모리 무료.",
+          "notes": []
+        },
+        {
+          "name": "Experiential Observability",
+          "rank": "#13",
+          "url": "https://www.producthunt.com/products/experiential-labs",
+          "tagline": "",
+          "summary": "에이전트 우선 관측 도구 — 에이전트 워크플로우의 실행을 모니터링하고 인사이트 제공(Experiential Labs).",
+          "pain": "에이전트가 모델·도구 사이에서 루프를 돌 때 기존 APM은 HTTP만, LLM 트레이싱은 프롬프트만 봄 — 왜 나쁜 답을 냈는지, 어느 홉이 지연을 태웠는지 안 보임.",
+          "idea": "에이전트 실행 전체를 추적해 세션·도구 호출·지연·비용을 한눈에 — 에이전트 행동을 관측 가능성의 일급 대상으로.",
+          "notes": []
+        },
+        {
+          "name": "sploithound",
+          "rank": "",
+          "url": "https://www.producthunt.com/products/sploithound",
+          "tagline": "",
+          "summary": "GitHub 레포를 실행하기 전에 가짜 익스플로잇·숨은 멀웨어를 잡는 무료 검증 도구(Vulners).",
+          "pain": "README는 \"동작하는 익스플로잇\"을 약속하지만 코드는 가짜 성공 메시지·무관한 페이로드·실행자를 노린 멀웨어일 수 있음 — 받아서 돌려보기 전엔 모름.",
+          "idea": "공개 레포 URL만 붙여넣으면 실제 내용 식별, 숨은 멀웨어·가짜 익스플로잇 탐지, 주장하는 CVE와 코드 일치 여부 대조, 코드 스니펫·라인 번호가 붙은 근거 제시. 실행 없이 분석, 가입 불필요, 무료.",
+          "notes": []
+        },
+        {
+          "name": "Thren",
+          "rank": "#23",
+          "url": "https://www.producthunt.com/products/thren",
+          "tagline": "",
+          "summary": "팀의 실제 지식 위에서 추론하는 에이전트 — Slack·문서·CRM·Jira를 권한별 지식 클러스터로 묶어 출처 달린 답변.",
+          "pain": "팀의 최고 지식은 Slack 스레드·문서·사람 머릿속에 흩어져 있고, AI 도구는 매번 0에서 시작 — 답의 출처도, 누가 볼 수 있는지도 불명확.",
+          "idea": "도구 연동 후 팀별 지식 클러스터 구성(누가 묻고 무엇을 인용할지 규칙), 답변마다 출처 표시, 기밀 클러스터는 권한 밖에서 숨김, MCP로 기존 AI 도구·에이전트 안에서 사용, RBAC·감사 로그.",
+          "notes": []
+        },
+        {
+          "name": "Daymoon",
+          "rank": "#31",
+          "url": "https://www.producthunt.com/products/daymoon",
+          "tagline": "",
+          "summary": "ChatGPT가 내 문서를 읽을 수 있는지 진단하고 고칠 곳을 알려주는 무료 도구.",
+          "pain": "사용자는 문서 사이트 대신 AI 에이전트에게 묻는데, AI가 문서를 못 읽으면 추측하거나 엉뚱한 곳에서 답을 가져옴 — 문서 팀은 그걸 알고 나서야 뒤늦게 발견.",
+          "idea": "문서 링크만 붙이면 ChatGPT·Claude·Cursor가 못 읽는 부분을 보여주고 우선순위대로 수정 항목 제시. 가입 없이 무료.",
+          "notes": []
+        },
+        {
+          "name": "Zeniscan",
+          "rank": "#25",
+          "url": "https://www.producthunt.com/products/zeniscan",
+          "tagline": "",
+          "summary": "5분 만에 끝내는 접근성 리스크 스캔 + AI 에이전트 대응 준비도 체크.",
+          "pain": "에이전트가 결제·폼·버튼에서 막히는 지점이 접근성 문제와 정확히 겹침 — WCAG 위반은 사람도 막고 ADA 소송 리스크도 됨.",
+          "idea": "주요 페이지를 WCAG 2.0/2.1/2.2(A·AA)로 스캔해 평문·법적 관점(ADA/Equality Act)으로 설명, 영향도순 수정 순위, 무료 AI 에이전트 준비도 체크(ChatGPT·쇼핑 에이전트가 결제까지 갈 수 있는지). 자동 수정 기능 예정.",
+          "notes": []
+        },
+        {
+          "name": "Chrupio",
+          "rank": "#29",
+          "url": "https://www.producthunt.com/products/chrupio",
+          "tagline": "",
+          "summary": "Slack 허들까지 자동 녹음하는 Mac용 회의 기록기 — 봇 없이, 내 Claude Code 구독으로 요약, 오픈소스(GPL-3.0).",
+          "pain": "기존 AI 노트테이커는 조용히 고장 나 일주일치 회의를 통째로 날림 — 봇이 들어와야 하고, 요약은 자기 구독이 아닌 별도 과금.",
+          "idea": "허들 시작을 감지해 자동 녹음, 음성으로 사람 식별(음성 지문은 Mac에만), 요약은 자기 Claude Code(Haiku)가 프로젝트 맥락을 알고 작성, 전사·검색은 로컬 MCP로, 고장 시 최대 5초 손실 + 90초 무음 알림, 텔레메트리 없음.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Otari의 \"단일 게이트웨이 + 라우팅·예산·관측\"을 hermes·연구실 K8s의 LLM 호출 통제층으로 — 코딩 에이전트가 쓰는 모델을 Otari 뒤에 두면 비용·라우팅 정책을 한곳에서 통제하고, 오픈웨이트 모델로 바꿔 타는 실험도 키 교체 없이 가능. homelab GPU 박스의 8B 보안 LLM도 같은 게이트웨이 뒤에 붙이면 \"로컬 모델 우선, 프론티어 폴백\" 라우팅이 됨.",
+        "Glen의 \"팀 공유 에이전트 메모리 + 회상 시 권한 체크 + 모순된 옛 결정 소환 중단\"과 Thren의 \"권한별 지식 클러스터 + 출처 달린 답변 + RBAC·감사 로그\"를 agentic SDLC의 컨텍스트층으로 — hermes가 굴리는 코딩 에이전트 세션의 결정·컨벤션을 Glen식으로 축적하고 Thren식으로 권한·출처를 달면, 다음 에이전트가 \"왜 이렇게 했는지\"를 증거와 함께 이어받음.",
+        "sploithound의 \"실행 없이 레포 검증 + CVE 주장 대조 + 코드 근거 제시\"를 에이전트 의존성 게이트로 — hermes가 가져오는 GitHub 코드·PoC를 실행 전에 sploithound식으로 검증하고, Experiential Observability의 에이전트 실행 추적과 묶으면 \"검증된 코드만 실행하고, 실행은 끝까지 추적\"되는 파이프라인이 됨. Daymoon의 \"AI가 내 문서를 읽을 수 있는지 진단\"은 CK의 공개 문서·핸즈온 사이트(DevOps playbook, 비교 사이트)에 그대로 적용 — ChatGPT·Claude가 CK의 글을 못 읽으면 인용도 안 됨."
+      ]
     }
   ]
 }
