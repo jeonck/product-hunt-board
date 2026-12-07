@@ -2266,6 +2266,97 @@
         "Periphery의 \"한 문장 변경 → 역할별 파급 + 코드 증거\"를 SRE PR 게이트로 — hermes가 뽑은 변경마다 Periphery식 blast-radius 체크를 CI에 걸면 게스트·저권한 사용자·접근성 엣지케이스가 머지 전에 드러남. 어제 CybeDefend 보안 게이트 제안과 한 쌍으로 \"보안 + 파급\" 두 축의 출하 전 게이트가 됨.",
         "SixWings GEO + Spyfolio 48시간 경쟁사 모니터링을 CK의 소상공인 AI 도구 트랙에 — Purple Rice 같은 로컬 가게에 \"AI 검색 가시성 감사 + 경쟁사 가격·메뉴 변경 알림\"을 묶은 월정액 패키지 아이디어. SixWings의 감사→제안서→로드맵 흐름이 그대로 영업 자료가 되고, Spyfolio의 48시간 이메일이 가게 사장에게 \"경쟁사가 뭘 바꿨는지\"를 알려주는 유지 장치가 됨."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "\"에이전트를 다루는 시대의 안전·관측·조율 도구들\" — 온디바이스 AI 방화벽(Alesia), 터미널 에이전트 오케스트레이션(axel.md), 티켓→PR 소프트웨어 팩토리(Cruise), 코딩 에이전트 로컬 분석(Opaline) 4축 + 실시간 음성(Gemini 4 Live)·조직 메모리(Morrow)·오픈소스 Figma(OpenPencil)·고객 대면 통합(Featurebase).",
+      "products": [
+        {
+          "name": "Featurebase",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/featurebase",
+          "tagline": "",
+          "summary": "고객 대면 도구 통합 — Fibi AI 에이전트가 8개 이상 채널(채팅·이메일·Slack·WhatsApp 등)에서 대화의 최대 80% 해결, 헬프센터·피드백 보드·로드맵·체인지로그까지 한 청구서로.",
+          "pain": "일마다 따로 도구가 있고 데이터가 안 공유됨 — 고객이 AI에서 사람으로 넘어갈 때 같은 설명을 반복해야 함.",
+          "idea": "한 대화 안에서 AI→사람 핸드오프(같은 대화라 재설명 없음), 채널·피드백·로드맵 간 고객 데이터 공유, 무료 플랜 + 런치 코드 PRODUCTHUNT20 첫해 20% 할인.",
+          "notes": []
+        },
+        {
+          "name": "Gemini 4 Live & Live Translate",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "tagline": "",
+          "summary": "구글 실시간 음성 모델 — 첫 응답 0.39초, Tau Voice v2 79.6%(Gemini 3.8 Live 65.1%에서 상승), 70개 이상 언어 실시간 번역은 2초 이내 시작, 2,000개 이상 프리셋 음성.",
+          "pain": "실시간 음성의 환각·약한 채팅 간 기억 — 복잡하고 사실 기반의 엄격한 작업은 여전히 검증 필요; 일부 기능은 아직 프리뷰·순차 출시 중.",
+          "idea": "조절 가능한 사고(thinking)·백그라운드 도구 호출·프리뷰 단계의 선제 비디오, 문장 구조가 다른 언어 쌍(영어–힌디어 등) 번역 정확도 개선 + 에코 감소. Gemini 앱·번역·Search Live·Live API/AI Studio 프리뷰에서 사용 가능.",
+          "notes": []
+        },
+        {
+          "name": "OpenPencil",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/openpencil-2",
+          "tagline": "",
+          "summary": "오픈소스·셀프호스팅 Figma 호환 디자인 워크스페이스 — .fig 파일 열고 저장, Figma와 양방향 복사·붙여넣기, Motion 타임라인, React/Vue + CSS/Tailwind 내보내기.",
+          "pain": "Figma는 닫혀 있음 — 임베드·스크립트·Claude Code로 디자인 작업을 돌릴 수 없고 피드백이 수년간 반영 안 됨.",
+          "idea": "MCP 클라이언트로 Claude Code가 캔버스를 직접 조작, 라이브 컴포넌트·토큰이 있는 Markdown 스펙 페이지, MIT 라이선스(Cloud는 Apache 2.0), GitHub 스타 10k+.",
+          "notes": []
+        },
+        {
+          "name": "axel.md",
+          "rank": "#4",
+          "url": "https://www.producthunt.com/products/axel-3",
+          "tagline": "",
+          "summary": "Rex 위 터미널 에이전트 오케스트레이션 — Claude Code·Codex·OpenCode 병렬 실행, 지속 세션·이름 있는 에이전트·Threads, 턴마다 worktree 격리 + 체크포인팅, Tailscale로 다른 머신에서도 접근.",
+          "pain": "병렬 에이전트는 누가 뭘 하는지·토큰 비용이 얼마인지 추적이 안 됨 — 나쁜 턴을 되돌리려면 이후 손수 고친 내용까지 잃음.",
+          "idea": "턴마다 worktree 격리라 되돌리기는 재프롬프트가 아니라 리버트, 체크포인팅으로 세션 이어받기, 오픈소스.",
+          "notes": []
+        },
+        {
+          "name": "Alesia",
+          "rank": "#9",
+          "url": "https://www.producthunt.com/products/alesia",
+          "tagline": "",
+          "summary": "온디바이스 AI 방화벽 — 브라우저·네이티브 앱·IDE·CLI에서 코딩 에이전트의 위험 명령 차단, 시크릿은 기기 밖으로 나가기 전 마스킹하고 응답에서 복원, 섀도우 AI 탐지.",
+          "pain": "사용자가 \"Allow\"를 연타하다 실수로 위험 명령을 승인 — 클라우드 방화벽은 프롬프트를 자기 서버로 보내 비용·프라이버시 문제.",
+          "idea": "커널 레벨 open() 차단이라 파일을 못 읽게 막은 에이전트가 스크립트를 써서 우회해도 막힘(메이커 답변), 10인까지 무료 영구, Pro €5/좌석/월 — 클라우드 방화벽 €50–70+ 대비 10분의 1 수준.",
+          "notes": []
+        },
+        {
+          "name": "Morrow",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/morrow-5",
+          "tagline": "",
+          "summary": "회사 사람 + AI 에이전트의 공유 기억(One brain) — 도구·사람·파일을 연결, 1,000개 이상 도구에서 승인 없이는 아무것도 안 하는 Action 에이전트, 사람과 에이전트가 같은 조직도, 파일 단위 권한·성과 추적.",
+          "pain": "회사 지식이 도구·사람·파일에 흩어져 사람도 에이전트도 공유 기억이 없음 — 에이전트는 역할·부서·관리자·접근권한이 없으면 그냥 또 하나의 챗봇.",
+          "idea": "에이전트에게도 역할·관리자·접근권한을 준 조직도, 승인 기반 실행 + 파일 단위 권한, 10–250명 팀 대상, 셀프호스팅·로컬 가능.",
+          "notes": []
+        },
+        {
+          "name": "Cruise",
+          "rank": "#14",
+          "url": "https://www.producthunt.com/products/cruise-2",
+          "tagline": "",
+          "summary": "오픈소스 소프트웨어 팩토리 — 티켓을 Research·Design·Plan·Implement·Review 5단계로 Claude Code·Codex·Gemini CLI가 처리해 리뷰된 PR까지, 사람 승인 또는 오토파일럿, Jira·GitHub·Slack 연동.",
+          "pain": "코딩 에이전트가 타이핑은 빠르게 했는데 그 주변 루프는 여전히 수작업 — 티켓 읽고, 에이전트 돌리고, diff 읽고, 고치고 반복.",
+          "idea": "티켓→PR 전 과정을 단계별 에이전트 + 리뷰 루프로 자동화, 모호한 티켓엔 명확화 질문(댓글 질의에 메이커 답변 방향), MIT·셀프호스팅 무료, 2026년 8–11월 주당 티켓 처리 34% 증가(메이커 주장).",
+          "notes": []
+        },
+        {
+          "name": "Opaline",
+          "rank": "#18",
+          "url": "https://www.producthunt.com/products/rudel",
+          "tagline": "",
+          "summary": "코딩 에이전트 로컬 분석 데스크톱 앱 — Claude Code·Codex·Antigravity의 사용량·비용·주간 한도·세션 비용·루프·MCP·스킬·서브에이전트·파일 diff를 로컬에서 보여줌, 계정·텔레메트리 없음.",
+          "pain": "에이전트 비용·루프가 불투명 — 어느 세션이 비쌌는지, 어디서 루프에 빠졌는지 안 보임; 생 로그만으로는 복잡한 워크플로 파악이 어려움.",
+          "idea": "로컬 Postgres + ClickHouse 서버로 무료·오픈소스 분석, 세션별 비용·좌절 지점·한도 추적. 참고: PH 슬러그는 opaline이 아니라 rudel.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Alesia의 온디바이스 AI 방화벽 + Opaline의 로컬 에이전트 분석을 hermes agentic SDLC에 묶기 — 실행 전엔 Alesia식 커맨드 차단·시크릿 마스킹 게이트, 실행 후엔 Opaline식 세션 비용·루프 분석을 걸면 \"실행 전 차단 + 실행 후 관측\" 두 축이 됨. 둘 다 로컬·오픈소스라 homelab 구조와 맞고, 어제 PandaProbe eval 게이트 제안과 합치면 \"차단·검증·관측\" 3단 게이트가 완성됨.",
+        "axel.md의 턴별 worktree 격리·체크포인팅 + Cruise의 티켓→PR 5단계 파이프라인을 hermes에 — 에이전트 턴마다 worktree 스냅샷을 찍고 Cruise식 Research→Review 단계를 거치면 \"되돌리기 쉬운 병렬 실행 + 리뷰 루프\" 구조. 나쁜 턴은 리버트 한 번으로 복구하고, 모호한 티켓엔 명확화 질문을 거는 패턴까지 그대로 가져올 수 있음.",
+        "Morrow의 \"사람+에이전트 조직도·역할·권한\" + Gemini 4 Live의 실시간 음성(0.39초 첫 응답)을 CK의 소상공인 AI 도구 트랙에 — Purple Rice 같은 가게의 전화 응대 에이전트에게 역할·관리자·승인선을 준 조직도를 만들고, 실시간 음성 번역으로 한국어·영어 손님 응대를 한 에이전트가 처리하는 묶음 상품 아이디어. Morrow의 승인 기반 실행이 \"에이전트가 맘대로 주문·결제를 못 하게\" 막는 안전장치가 됨."
+      ]
     }
   ]
 }
