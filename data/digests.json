@@ -2630,6 +2630,97 @@
         "Trunk Dynamic CI의 \"룰 먼저, 에이전트 verdict, false skip은 머지 큐 피드백\" 패턴을 hermes CI 게이트로 — 에이전트가 쏟아내는 PR의 CI 비용을 Learning 모드처럼 \"스킵 예측 먼저 보여주고\" 단계적으로 집행. CK의 GitHub Actions 트랙 + 사이드 프로젝트 CI에 바로 적용 가능한 무료 시작점.",
         "Kilo Desktop의 \"세션별 worktree 격리 + 상태 보드 + /resume-claude 세션 import\"를 hermes 멀티에이전트 운영 콘솔의 참조 모델로 — 어제 hivemon(플릿 모니터)·Loopback Inbox(질문 인박스)와 합치면 \"격리 실행 → 상태·비용 보기 → 질문 답하기\"가 한 화면에 모이는 hermes 콘솔 그림이 됨. Kilo는 오픈소스라 패턴을 직접 뜯어볼 수 있음."
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "\"에이전트 신뢰·프라이버시·데이터의 날\" — 에이전트 체크포인트/되감기(Hronika), 프라이버시 코딩 에이전트(Lumo Code), 에이전트용 데이터 플랫폼(Altertable), 선제형 AI 동료(Claude Duet), 로컬 파인튜닝(frugl), 에이전트 검색 가속(Exa 3.1), 셀프호스팅 PaaS(Nitrobase), 로컬 SQL 워크스페이스(Superintendent) 8축.",
+      "products": [
+        {
+          "name": "Altertable.ai",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/altertable",
+          "tagline": "",
+          "summary": "DuckDB 기반 AI 네이티브 데이터 플랫폼 — SQL/API로 수집, OpenTelemetry 로그·트레이스·메트릭 수신, DB·웨어하우스·S3를 데이터 이동 없이 페더레이션 쿼리, 메트릭·시맨틱 모델·문서를 에이전트와 사람의 공유 컨텍스트로.",
+          "pain": "비즈니스 데이터·제품 분석·관측 데이터가 도구마다 흩어져 있어, 사람도 에이전트도 이상 징후 조사와 지표 정의 일관성 유지가 어려움.",
+          "idea": "데이터를 제자리에 둔 채 같은 SQL 엔진으로 조인, MCP/API로 에이전트에 스키마·지표 정의·권한 범위 내 접근 제공, 내장 에이전트가 지표 모니터링·파이프라인 실행·변경 조사.",
+          "notes": []
+        },
+        {
+          "name": "Claude Duet",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+          "tagline": "",
+          "summary": "먼저 연락하는 선제형 AI 동료 — 아침 브리프(인박스·캘린더), 답장·다음 단계 초안, 회의 세팅·대시보드·계약 준비 같은 큰 일까지 자체 클라우드 컴퓨터에서 수행, 민감한 행동 전 승인 요청. Pro/Max/Ultra 리서치 프리뷰.",
+          "pain": "AI 도구가 입력만 기다려서, 정작 챙겨야 할 메일·일정·후속 조치를 사람이 계속 확인해야 함.",
+          "idea": "연결된 인박스·캘린더를 스스로 확인해 먼저 알리고, 초안은 승인용으로 준비, 발송·결제 같은 민감 행동은 사전 확인.",
+          "notes": []
+        },
+        {
+          "name": "Hronika",
+          "rank": "#6",
+          "url": "https://www.producthunt.com/products/hronika",
+          "tagline": "",
+          "summary": "AI 에이전트용 버전 관리 — 모든 추론·도구 호출을 체크포인트로 저장해, 컨텍스트가 엉키면 처음부터 다시 시작하지 않고 이전 체크포인트로 되감기. SDK/REST, 프레임워크 무관.",
+          "pain": "도구 결과 하나가 잘못되면 에이전트가 그 위에 10단계를 쌓아 컨텍스트가 오염되고, 디버깅하려면 루프를 처음부터 재시작하며 부작용(API 쓰기·파일 수정)까지 반복됨.",
+          "idea": "단계별 체크포인트 + 되감기/재개, 나쁜 브랜치도 히스토리에 보존, 다른 머신에서 추론 재요청 없이 재생. 단, 현재는 컨텍스트만 복원 — 파일시스템 롤백·도구 행동 취소는 계획 단계(메이커 고지).",
+          "notes": []
+        },
+        {
+          "name": "Lumo Code",
+          "rank": "#7",
+          "url": "https://www.producthunt.com/products/proton-2",
+          "tagline": "",
+          "summary": "Proton의 오픈소스 터미널 코딩 에이전트 — Plan(읽기 전용)/Ask(변경 전 승인) 모드, Ctrl+R 줄 단위 리뷰, 서명된 세션 기록 `lumo verify`, Privacy mode가 민감 정보를 로컬에서 마스킹 후 전송, 로컬 모델(Ollama/LM Studio)·BYOK 지원.",
+          "pain": "코딩 에이전트에 사내 코드를 맡기면 코드·세션이 어디로 가는지, 학습에 쓰이는지 통제할 수 없음.",
+          "idea": "스위스/EU 인프라·무로그·무학습(Proton 주장), zero-access 암호화 세션 히스토리, 전송 전 로컬 마스킹, 세션 기록 서명 검증으로 감사 가능성 확보.",
+          "notes": []
+        },
+        {
+          "name": "frugl",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/frugl-3",
+          "tagline": "",
+          "summary": "클라우드 GPU 없이 내 머신에서 1B LLM 전체 가중치 파인튜닝 — 메모리 예산을 정하면 컴파일러가 실행 전에 버퍼를 계획하고, 안 맞으면 얼마나 부족한지·무엇이 도움이 되는지 알려줌. 무료·오픈소스.",
+          "pain": "LLM 학습은 메모리 부족을 크래시로 알려주고, 로컬 파인튜닝은 비싼 하드웨어나 LoRA 타협이 전제였음.",
+          "idea": "사전 메모리 계획(결정적 버퍼 배치)으로 팬리스 16GB MacBook Air에서 Llama 3.2 1B 12억 가중치 전체 파인튜닝(메이커 주장), GPT-2 124M은 PyTorch eager 6.90GiB 대비 3.13GiB, 브라우저에서 설치 없이 모델 적합성 확인.",
+          "notes": []
+        },
+        {
+          "name": "Exa 3.1",
+          "rank": "#13",
+          "url": "https://www.producthunt.com/products/exa-ai",
+          "tagline": "",
+          "summary": "에이전트용 검색 API 업그레이드 — 새 임베딩 모델, objective 파라미터, Lite p50 408→134ms(-67%)·Auto 1,378→843ms(-39%), 하이라이트 토큰 10~15% 절감, 구조화 인덱스 139억 엔터티. 추가 비용·코드 변경 없음(Exa 주장).",
+          "pain": "에이전트 검색의 꼬리 지연(p95)이 병렬 도구 호출을 막고, 페이지 추출 토큰이 비용을 키움.",
+          "idea": "지연 단축 + 토큰 효율 하이라이트 + 금융·경제 구조화 데이터(SEC 공시·13F·시계열)까지 인덱스 확장. 벤치마크 방법은 미공개라 수치는 벤더 주장으로 취급.",
+          "notes": []
+        },
+        {
+          "name": "Nitrobase",
+          "rank": "#16",
+          "url": "https://www.producthunt.com/products/nitrobase-2",
+          "tagline": "",
+          "summary": "VPS를 내 PaaS+BaaS로 — SSH 연결하면 Docker·Traefik v3 설치, Supabase/Appwrite/PocketBase/n8n 원클릭, DB 웹 콘솔, sslip.io HTTPS·Cloudflare Tunnel, S3 백업·복원, 내장 MCP 서버로 에이전트가 배포·관리. fair-source(FSL-1.1, 2년 후 Apache 2.0).",
+          "pain": "셀프호스팅은 소유권은 얻지만 부트스트랩·인증서·백업·모니터링 운영 부담이 그대로 따라옴.",
+          "idea": "프로비저닝부터 백업·알림·감사 로그·2FA까지 컨트롤 패널이 자동화, 에이전트용 MCP/REST로 배포 운영까지 위임 가능.",
+          "notes": []
+        },
+        {
+          "name": "Superintendent",
+          "rank": "",
+          "url": "https://www.producthunt.com/products/superintendent-app",
+          "tagline": "",
+          "summary": "사람과 AI가 함께 쓰는 로컬 SQL 데스크톱 앱 — CSV(최대 40GB) 자동 정리 임포트, Postgres/MySQL/ClickHouse/Snowflake 연결해 로컬 CSV와 SQL 조인, 수백만 행 스크롤·셀 편집, Claude Code/Codex·MCP 에이전트가 같은 워크스페이스에서 작업. 무료·MIT.",
+          "pain": "대용량 CSV는 Excel이 못 열고, 웨어하우스 적재는 쿼리당 3~10초 + 프로덕션 DB와 조인하려면 ETL 우회가 필요.",
+          "idea": "전부 로컬 실행이라 빠르고 데이터가 머신을 떠나지 않음, 원격 테이블 원클릭으로 가져와 조인, 워크스페이스 저장해 마이그레이션 후 재검증.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Hronika의 \"추론·도구 호출 체크포인트 + 되감기 + 나쁜 브랜치 보존\"을 hermes agentic SDLC의 실행 기록 계층으로 — 단, 메이커 고지대로 컨텍스트만 복원되고 파일·외부 부작용은 안 돌아오므로, CK의 게이트 설계에서는 \"되감기 가능 구간\"과 \"비가역 행동(발송·푸시·삭제)\"을 명시적으로 분리하는 규칙으로 번역할 것. 어제 Trotta(인바운드 스크린)와 합치면 입력 검증→체크포인트 실행→되감기까지 한 그림.",
+        "Lumo Code의 \"Plan/Ask 모드 + Privacy mode 로컬 마스킹 + 서명된 세션 기록(lumo verify)\"을 AI Security 포지셔닝의 참조 패턴으로 — 에이전트 세션을 감사 가능한 기록으로 남기고 민감 정보를 전송 전에 가리는 설계는 CK의 관측가능성·감사 배경과 직결. hermes에도 세션 기록 서명/검증 한 줄을 넣으면 차별점이 됨.",
+        "Altertable의 \"OpenTelemetry 수신 + 페더레이션 쿼리 + 시맨틱 모델을 에이전트 공유 컨텍스트로\"를 관측가능성 툴 제작의 방향으로 — 로그·트레이스·메트릭을 옮기지 않고 제자리에서 조인하고 지표 정의를 에이전트와 공유하는 구조는, CK가 만드는 SRE 도구가 \"대시보드\"에서 \"에이전트가 질의하는 컨텍스트 계층\"으로 가는 경로를 보여줌."
+      ]
     }
   ]
 }
