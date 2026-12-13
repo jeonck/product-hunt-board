@@ -2812,6 +2812,97 @@
         "Tabifai의 \"0행/얇은 결과 감지 → 원인 진단 → 수리 → 재실행 → 보고\" 루프를 agentic SDLC의 자가수리 패턴으로 — 단, 수리 범위를 샌드박스 테스트 통과분으로 제한하고 승인 행만 흘려보내는 Tabifai의 게이트처럼, CK의 파이프라인에서도 \"자동 수리 + 사람 승인 후 반영\" 경계를 명시할 것. 어제 Hronika 체크포인트와 합치면 감지→되감기→수리→승인 그림이 완성됨.",
         "Roma의 \"에이전트 위 공유 태스크 큐\"와 SidePulse의 \"상태를 주변시 신호로\"를 hermes 운영 계층으로 — 여러 에이전트/크론이 도는 CK 환경에서 열림/진행/리뷰 대기를 한 큐로 보고, 승인 대기는 화면을 열지 않아도 알 수 있게 하는 것이 실제 병목. GPT-6.3 Astra persistent mode처럼 하루 넘게 도는 작업이 늘수록 이 상태 계층의 가치가 커짐."
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "\"로컬·오프라인·내 기계에 남는 에이전트 운영의 날\" — Mac 로컬 CRM(CabinCRM), 네이티브 메일(Nimbra), 죽지 않는 SSH(Termphin), 다른 Mac 창 하나(Wormhole), 사람+에이전트 공유 폴더(Treehouse), 에이전트 산출물 집(ArtifactKit), 빌드마다 AI 전문가 테스트(Aucert), LAN으로 코딩 에이전트 원격 제어(BrewPing) 8축.",
+      "products": [
+        {
+          "name": "CabinCRM",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/cabincrm",
+          "tagline": "",
+          "summary": "Mac 안에 사는 1인용 CRM — 연락처·딜·후속 조치·견적이 내 컴퓨터 파일 하나에, 메뉴바 리마인더, 견적 PDF/Apple Mail 초안, AI 어드민은 옵트인+읽기/변경 범위 선택+행동 로그. €149 평생(3 Mac) 또는 €49/년, 구독 없음.",
+          "pain": "팀 CRM은 좌석당 월 과금에 고객 목록을 남의 서버에 두고, 스프레드시트는 누구에게 연락할지 알려주지 않음.",
+          "idea": "로컬 파일 + 자연어 리마인더(\"Friday 3pm\") + 어디서든 빠른 메모, AI는 끈 상태가 기본이고 켜도 권한·로그를 사용자가 통제. CSV 내보내기로 락인 없음.",
+          "notes": []
+        },
+        {
+          "name": "Nimbra",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/nimbra",
+          "tagline": "",
+          "summary": "Rust+GPU 네이티브 메일 클라이언트(Mac/Windows/Linux) — AI 없음, 키보드 퍼스트(모든 동작 한 키), 메일·로그인은 내 컴퓨터에만, Gmail/Outlook/IMAP, Split Inbox·스누즈. 무료·오픈소스.",
+          "pain": "메일 앱은 무겁고 AI 기능이 덕지덕지 붙으며, 내 메일이 중간 서버를 거침.",
+          "idea": "속도와 단순함을 기능으로 — 즉시 열리고 방해하지 않으며, 서버 없이 메일 서버와 직접 통신.",
+          "notes": []
+        },
+        {
+          "name": "Termphin",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/termphin",
+          "tagline": "",
+          "summary": "죽지 않는 SSH — 서버의 작은 Rust 헬퍼가 셸을 붙들고 있어 화면 잠금·신호 끊김·Wi-Fi→LTE 전환에도 세션 유지, 노트북에서 시작해 폰에서 같은 화면 이어받기. GPLv3, 무료(Pro $4.99/월은 푸시·동기화).",
+          "pain": "폰 SSH는 잠금/네트워크 전환마다 긴 빌드나 Claude Code 작업이 죽음.",
+          "idea": "셸을 앱이 아닌 서버에 두는 구조 + 긴 명령 완료/입력 대기 알림(마지막 줄 인용), E2E 암호화 동기화, 호스트 키 피닝·점프 호스트·Tailscale 폴백.",
+          "notes": []
+        },
+        {
+          "name": "Wormhole",
+          "rank": "#12",
+          "url": "https://www.producthunt.com/products/wormhole-2",
+          "tagline": "",
+          "summary": "다른 Mac의 창 하나만 내 Mac의 진짜 창으로 — Dock 아이콘·⌘Tab·풀 Retina, 계정 없음(6자리 코드 페어링), 직접 연결 E2E 암호화. 무료 1창, 다중 창은 일회성 라이선스.",
+          "pain": "화면 공유는 다른 Mac 전체 데스크톱을 작은 창에 욱여넣어 원하는 앱 하나를 찾아 헤매게 함.",
+          "idea": "전체 화면이 아닌 창 단위 원격 + 어느 Mac인지 색상 링으로 표시해 잘못 입력 방지, Tailscale 주소로 다른 네트워크도 가능.",
+          "notes": []
+        },
+        {
+          "name": "Treehouse",
+          "rank": "#13",
+          "url": "https://www.producthunt.com/products/treehouse-2",
+          "tagline": "",
+          "summary": "사람+AI 에이전트 공유 폴더 — 로컬 폴더가 모두에게 동기화되고 브라우저에선 워크스페이스로 열림, 모든 변경에 사람/에이전트 작성자 라벨, 파일/폴더 링크 공유. AGPL 오픈소스, 에이전트는 전 플랜 무료.",
+          "pain": "에이전트는 파일에 강하지만 Notion은 페이지 단위로 거쳐야 하고, 폴더 하나는 팀 공유·히스토리·클라이언트 전달이 안 됨.",
+          "idea": "파일시스템을 인터페이스로 유지한 채 동기화·히스토리·공유만 얹음. 제작사는 5개월간 약 7,800개 파일로 회사 운영 중이라고 밝힘.",
+          "notes": []
+        },
+        {
+          "name": "ArtifactKit",
+          "rank": "",
+          "url": "https://www.producthunt.com/products/artifactkit",
+          "tagline": "",
+          "summary": "어느 에이전트로 만들든 산출물의 집 하나 — Claude로 만든 리포트를 Codex가 업데이트해도 공유 링크는 그대로, 버전 히스토리·댓글·취소 가능한 링크. 오픈소스 셀프호스트 또는 첫 3개 무료 호스팅.",
+          "pain": "에이전트를 바꿀 때마다 산출물을 어떻게 넘기고, 이미 보낸 링크가 최신본을 가리키는지 보장할 방법이 없음.",
+          "idea": "HTML 발행 지점을 에이전트 밖에 두고 링크를 안정시키는 공유 계층 — 어제 Roma(태스크 큐)에 이은 산출물 버전.",
+          "notes": []
+        },
+        {
+          "name": "Aucert",
+          "rank": "#26",
+          "url": "https://www.producthunt.com/products/aucert",
+          "tagline": "",
+          "summary": "빌드마다 AI 전문가 벤치(YC F26) — 디자이너·접근성·카피 약속 검증·스토어 규칙·빌드 분석 전문가가 각자 렌즈로 탐색, 테스트 스크립트 없이 빌드 업로드만으로 설명 있는 발견 제공. 첫 스캔 무료.",
+          "pain": "릴리스 직전 \"작은 Android 폰에서 체크아웃 확인한 사람?\"에 침묵 — 수동 확인은 빠지고 테스트 스위트는 또 하나 늘어남.",
+          "idea": "단일 스위트가 아닌 다중 렌즈 전문가 분업 + 종합 담당(Sage)이 중요도 판단. 샘플: Wikipedia Android 37화면·36개 확인 이슈·21분(메이커 주장). 헌터의 질문 — 진짜 버그와 AI의 과한 의견의 경계는 미해결.",
+          "notes": []
+        },
+        {
+          "name": "BrewPing",
+          "rank": "#32",
+          "url": "https://www.producthunt.com/products/brewping",
+          "tagline": "",
+          "summary": "LAN으로 폰에서 코딩 에이전트 원격 제어 — Claude Code/Codex/OpenCode/pi 상태를 보고 다음 지시·위험 명령 승인/거부를 iPhone에서, Apple Watch 음성 지시. 계정·릴레이·텔레메트리 없음, MIT 무료.",
+          "pain": "에이전트를 켜두고 자리를 비우면 20분 전에 끝났거나 yes/no 승인에서 멈춰 있고, 폰 SSH는 스크롤백 벽이라 상태 파악·승인이 고통.",
+          "idea": "클라우드 릴레이 대신 로컬 네트워크 직결로 프롬프트·코드가 남의 서버를 안 거침. 단, 제작사가 솔직히 고지: LAN 구간은 아직 평문 HTTP(TLS 설계만 됨), 승인 게이트는 샌드박스가 아님.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "BrewPing의 \"LAN 직결 + 승인 게이트, 단 평문 HTTP 고지\"를 hermes/에이전트 운영의 보안 체크리스트로 — 릴레이를 없애는 것만으로 안전하지 않고, 전송 암호화·승인 범위·샌드박스 유무를 분리해 표기하는 BrewPing식 솔직한 한계 고지가 CK의 AI Security 포지셔닝에 그대로 쓸 수 있는 신뢰 패턴. 어제 SidePulse(상태 표시)·Roma(태스크 큐)에 승인 채널까지 붙으면 운영 계층 그림이 완성됨.",
+        "Treehouse의 \"파일시스템 유지 + 작성자 라벨 히스토리\"와 ArtifactKit의 \"링크 안정 + 취소 가능\"을 agentic SDLC 산출물 계층으로 — 에이전트가 만든 리포트·대시보드가 어느 에이전트 산인지, 누가 바꿨는지, 링크를 언제 끊을 수 있는지가 CK 파이프라인의 감사 가능성(auditability) 요구와 직결. Notion식 페이지 API를 거치지 않는 파일 우선 설계도 CK의 기존 폴더 기반 작업과 맞음.",
+        "Aucert의 \"다중 렌즈 AI 전문가 + 종합 판단\"을 QA TF 경험과 연결한 리뷰 게이트 설계로 — 단일 리뷰 에이전트보다 디자인/접근성/약속 검증/규칙처럼 렌즈를 나눈 벤치가 발견 품질과 설명 가능성을 높임. 단, 헌터가 지적한 \"진짜 버그 vs 과한 의견\" 경계가 핵심 설계 문제라, CK라면 확인됨(confirmed)/의견(opinion) 등급 분리와 오탐률 측정을 게이트 조건으로 넣을 것."
+      ]
     }
   ]
 }
