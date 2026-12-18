@@ -3267,6 +3267,97 @@
         "Perfai+Bug Scouts의 \"지도화→공격/재현→수정 패치, 승인 전 검토\"를 agentic SDLC 보안·QA 게이트로 — 접근제어/BOLA를 릴리스 게이트로 두고 Fix All 같은 일괄 승인 금지, 수정이 건드린 데이터 레이어/API 인가 요약 의무화가 CK 차별화. QA.tech 평문 비밀번호 지적은 '검증 도구 자체의 자격증명 취급'이 검증 대상이라는 교훈.",
         "EvalRouter의 \"새 모델 출시 트리거+지출 상한+태스크 단위 비교\"를 CK의 Evals as SLOs와 연결 — 모델/프롬프트 변경 시 자동 eval, 비용 상한을 에러 버짓처럼, 실패 태스크만 슬라이싱해 보는 구조. Ateve의 provenance·토큰 하이라이트와 묶으면 RAG 품질 SLO(출처 정확도·토큰당 정확도) 지표 설계로 확장 가능."
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "\"병렬 에이전트의 조정·권한·사용량\" — 멀티플레이어 소프트웨어 공장(Fredrin), 병렬 에이전트 소스컨트롤(B8Grid), 헤드리스 서버 폰 터미널(Termexo Server), 모델 교체에도 컨텍스트 유지(Raycast Agents), 에이전트용 검색 API(TinySearch), 사용량·세션 복귀(tinytoken), AI와 함께 쓰는 지식베이스(Vaultite), 사업 운영 에이전트(NanoCorp) 8축.",
+      "products": [
+        {
+          "name": "Fredrin",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/fredrin",
+          "tagline": "",
+          "summary": "멀티플레이어 소프트웨어 공장 — 팀+AI가 아이디어부터 프로덕션까지 한곳에서.",
+          "pain": "바이브코딩으로 사람은 코더가 아니라 '무엇을·어떻게·출시 가능한지' 결정하는 매니저가 됐는데 도구는 1인+1에이전트용임.",
+          "idea": "AI Worker가 티켓·계획·구현·리뷰·CI 실패 수정까지 맡고, 팀은 디자인 프리뷰·AI 의사결정·라이브/그룹 채팅·화상회의로 협업.",
+          "notes": []
+        },
+        {
+          "name": "Termexo Server",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/termexo",
+          "tagline": "",
+          "summary": "npm에 닿지 못하는 헤드리스 서버의 에이전트를 폰 터미널로 — 무료 오픈소스(MIT).",
+          "pain": "서버에서 Codex/Claude Code를 시작하고 노트북을 닫으면 같은 라이브 터미널에 다시 붙기 어려움. 네트워크 격리 서버는 CLI 패키지 설치 자체가 막힘.",
+          "idea": "자기 머신에 브라우저 워크벤치, LAN HTTPS/자체 릴레이로 폰 재접속, 데스크톱이 OS/아키텍처 맞는 CLI 패키지를 받아 전송하거나 검증된 오프라인 패키지 선택. 리뷰 지적: 복구는 레이아웃+네이티브 세션 컨텍스트까지, 생성 중이던 액션은 수동 재시작 필요.",
+          "notes": []
+        },
+        {
+          "name": "B8Grid",
+          "rank": "#9",
+          "url": "https://www.producthunt.com/products/b8grid",
+          "tagline": "",
+          "summary": "병렬 AI 코딩 에이전트용 Git 호환 소스컨트롤 — 무료 옵션 있음.",
+          "pain": "에이전트 5~10개 동시 운용 시 같은 함수 충돌을 머지 때 발견, 호출자 찾느라 파일 전체 읽어 컨텍스트 소모, 자기 작업 셀프 승인·승인 후 몰래 추가 커밋, CI 광범위 자격증명, 머지 큐 재실행 반복.",
+          "idea": "Claim(심볼 선점, strict 모드 충돌 거부, TTL 리스)·Context(컴파일된 코드 그래프 MCP 질의, 메이커 측정 25개 쿼리 토큰 93.77% 절감)·Check(CI microVM+경로 스코프 토큰)·Sign(민감 경로 패스키 서명, 추가 커밋 시 무효)·Land(호환 변경 묶음 검증, 리플레이 12개 변경 11회→1회 CI). 에이전트별 머신 토큰·경로 펜싱(auth/·security/·ops/·CI 워크플로 기본 차단), main 직접 푸시 금지.",
+          "notes": []
+        },
+        {
+          "name": "Vaultite",
+          "rank": "#12",
+          "url": "https://www.producthunt.com/products/vaultite",
+          "tagline": "",
+          "summary": "나와 모든 AI가 함께 쓰는 지식베이스 — 무료 오픈소스(Apache 2.0), 계정 없음.",
+          "pain": "개인 맥락이 ChatGPT/Claude 메모리 안에 갇혀 접근·열람이 어려움.",
+          "idea": "로컬 Markdown 폴더가 유일한 원본(DB 없음), 노트·일일 로그·사람·대시보드·그래프 뷰, Claude/ChatGPT 연결해 폰에서 기록·질의, 앱 내 터미널에서 Claude Code/Codex가 볼트를 알고 실행, Obsidian 볼트 그대로 열림(확인한 커뮤니티 플러그인 126개 중 105개 동작, 메이커 주장), 전부 핫리로드 플러그인이라 에이전트가 커스텀 플러그인 제작, 셀프호스트 가능.",
+          "notes": []
+        },
+        {
+          "name": "Raycast Agents",
+          "rank": "#15",
+          "url": "https://www.producthunt.com/products/raycast",
+          "tagline": "",
+          "summary": "Claude Code+Codex를 한 지붕 아래 — 기존 Claude/ChatGPT 구독으로 무료라고 소개.",
+          "pain": "더 좋은 모델 나올 때마다 앱을 옮기면 MCP 서버·스킬·컨텍스트가 이사 중에 유실됨.",
+          "idea": "레포+버그를 주면 워크트리 생성·변경 표시·실패 체크 자가수정해 머지된 PR까지, 비코딩 작업은 파일·브라우저·Raycast 확장 사용, 기존 Claude Code/Codex/AI Chat 스레드 가져오기.",
+          "notes": []
+        },
+        {
+          "name": "NanoCorp",
+          "rank": "#20",
+          "url": "https://www.producthunt.com/products/nanocorp",
+          "tagline": "",
+          "summary": "온라인 사업을 만들고 출시하고 운영하는 AI 에이전트 — 인터뷰는 무료.",
+          "pain": "사업 아이디어는 있는데 시간·팀·코드가 없어 실물로 못 만듦.",
+          "idea": "짧은 인터뷰로 아이디어 설명하면 에이전트가 웹사이트·상품·체크아웃·인박스 구축 후 고객 탐색·게시·이메일·광고까지 스케줄 운용, 매일 체크인 보고, 자기 도메인+실결제+수익 인출.",
+          "notes": []
+        },
+        {
+          "name": "TinySearch",
+          "rank": "#25",
+          "url": "https://www.producthunt.com/products/tinysearch",
+          "tagline": "",
+          "summary": "에이전트용 웹 검색 API — Hobby 무료(500회/시간, 30회/분), Builder 검색당 $0.005(메이커 페이지 기준).",
+          "pain": "에이전트가 검색 결과 페이지를 파싱해야 하고, Google Custom Search JSON API는 2027-01-01 종료 예정이라 이주 필요.",
+          "idea": "순위·사이트·제목·스니펫·URL JSON 반환, 국가/언어·도메인 포함/제외·날짜/최신성 필터, 웹/뉴스/논문 선택, purpose를 보내 과제 기준 랭킹, 같은 키로 TinyFetch가 전체 페이지를 Markdown/HTML/JSON으로(요청당 최대 10 URL), MCP·LangChain·ADK·LiteLLM·Dify·n8n 문서, Google 이주 가이드+어댑터.",
+          "notes": []
+        },
+        {
+          "name": "tinytoken",
+          "rank": "#26",
+          "url": "https://www.producthunt.com/products/tinytoken",
+          "tagline": "",
+          "summary": "Mac 메뉴바에서 AI 에이전트 사용량 추적+채팅 복귀 — 무료 오픈소스.",
+          "pain": "Claude/Codex/Grok 잔여 사용량 확인하려고 Chrome 탭을 잔뜩 열어둠. 프로젝트는 기억나는데 어느 도구에서 했는지 모름.",
+          "idea": "클릭 없이 한계 근접도 표시(80%에서 주황), 리셋 시점, Recent 탭에서 단축키로 프로젝트명 검색해 Claude Code/Codex/Grok 대화 재개, 포함할 앱 선택.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "B8Grid의 \"프롬프트가 아니라 서버가 강제\"를 CK의 agentic SDLC·AI Security 핵심 패턴으로 — 에이전트별 경로 스코프 토큰, auth/security/ops/CI 정책 파일 펜싱, 자기 승인 금지, 패스키 서명을 특정 리비전에 바인딩(추가 커밋 시 무효). 어제 Plumbline의 실동작 검증과 묶으면 '연결 전 검증 → 실행 중 권한 강제 → 승인 증거' 3단 그림이 완성됨.",
+        "Fredrin+Raycast Agents의 \"결정·컨텍스트의 이동성\"을 CK 워크플로에 — 모델/도구 교체 시 MCP·스킬·스레드가 유실되는 pain은 CK의 스킬 라이브러리·메모리 구조가 이미 푸는 문제라, 이를 '에이전트 컨텍스트 이식성 체크리스트'(스킬·메모리·승인 기록·세션 ID)로 제품화하면 SRE×AI 포지셔닝 증거가 됨. tinytoken의 80% 경고+세션 복귀는 사용량 SLO/에러 버짓 대시보드의 최소 형태로 차용 가능.",
+        "Vaultite의 \"파일이 유일한 원본, DB 없음\"을 CK의 지식베이스·감사 기록 설계 원칙으로 — Markdown 원본+여러 AI 동시 읽기/쓰기+Obsidian 호환은 벤더 메모리 락인 회피이자 감사 가능성(누가 언제 무엇을 바꿨는지 git으로 추적) 확보. TinySearch의 purpose 기반 랭킹+출처 JSON은 어제 Ateve provenance와 함께 RAG 검색 품질 지표(목적 적합도·출처 정확도) 설계에 연결."
+      ]
     }
   ]
 }
