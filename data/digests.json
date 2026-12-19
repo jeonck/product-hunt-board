@@ -3358,6 +3358,97 @@
         "Fredrin+Raycast Agents의 \"결정·컨텍스트의 이동성\"을 CK 워크플로에 — 모델/도구 교체 시 MCP·스킬·스레드가 유실되는 pain은 CK의 스킬 라이브러리·메모리 구조가 이미 푸는 문제라, 이를 '에이전트 컨텍스트 이식성 체크리스트'(스킬·메모리·승인 기록·세션 ID)로 제품화하면 SRE×AI 포지셔닝 증거가 됨. tinytoken의 80% 경고+세션 복귀는 사용량 SLO/에러 버짓 대시보드의 최소 형태로 차용 가능.",
         "Vaultite의 \"파일이 유일한 원본, DB 없음\"을 CK의 지식베이스·감사 기록 설계 원칙으로 — Markdown 원본+여러 AI 동시 읽기/쓰기+Obsidian 호환은 벤더 메모리 락인 회피이자 감사 가능성(누가 언제 무엇을 바꿨는지 git으로 추적) 확보. TinySearch의 purpose 기반 랭킹+출처 JSON은 어제 Ateve provenance와 함께 RAG 검색 품질 지표(목적 적합도·출처 정확도) 설계에 연결."
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "\"에이전트를 어디에 붙이고 어떻게 검증하나\" — 무료 상태페이지(polystatus.dev), 에이전트 사용자용 분석·평가·게이트웨이(Agentrail), 회의에 들어오는 에이전트(Botato), 모델 교체형 코딩 에이전트(Perplexity for Engineering), 에이전트가 쓰는 디자인 시스템(Once UI 3.x), 셀프호스트 문서 파싱(ABBYY FineParser), AI에 붙여넣기 전 시크릿 마스킹(Wring 2.0), 임상 AI 실시간 검증(GoodHart Labs) 8축.",
+      "products": [
+        {
+          "name": "polystatus.dev",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/polylane",
+          "tagline": "",
+          "summary": "도메인만 넣으면 몇 초 만에 무료 상태페이지 — 모회사 Polylane은 \"인시던트 전에 고치는 AI 에이전트, 아무도 온콜이면 안 된다\"가 표방.",
+          "pain": "상태페이지 만들려면 서비스 목록·브랜딩·업타임 체크를 일일이 수작업으로 엮어야 함.",
+          "idea": "도메인 입력하면 공개 서비스를 찾아 브랜드에 맞추고 업타임 체크, 제공자 장애 리포트(outages.live)와 TLS 체크까지 끌어옴. 페이지 표기 무료.",
+          "notes": []
+        },
+        {
+          "name": "Agentrail",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/agentrail-2",
+          "tagline": "",
+          "summary": "사용자가 AI 에이전트인 제품을 위한 분석·평가(Evals)·게이트웨이.",
+          "pain": "에이전트 사용자가 제품을 실제로 어떻게 쓰는지, 성공하는지 팀이 볼 수 없음.",
+          "idea": "에이전트 트래픽을 계측해 분석·평가하고 게이트웨이로 라우팅. 가격 표기는 페이지에서 확인 못 함.",
+          "notes": []
+        },
+        {
+          "name": "Botato",
+          "rank": "#4",
+          "url": "https://www.producthunt.com/products/botato-2",
+          "tagline": "",
+          "summary": "내 기존 AI 에이전트(Instinct, Hermes 등)를 회의에 데려오기 — 무료 옵션 있음, 메이커 말로 첫 3회는 무료.",
+          "pain": "에이전트는 인박스·문서·캘린더 맥락을 이미 아는데 회의에서만 빠져 있음.",
+          "idea": "에이전트가 Google Meet/Teams에 참여해 채팅·음성·화면공유로 답하고, 끝나면 노트·트랜스크립트 제공.",
+          "notes": []
+        },
+        {
+          "name": "Perplexity for Engineering",
+          "rank": "#8",
+          "url": "https://www.producthunt.com/products/perplexity-ai",
+          "tagline": "",
+          "summary": "작업 중간에 모델을 바꾸는 코딩 에이전트 — Pro/Max 포함, 유료 표기.",
+          "pain": "맥락이 한 모델에 묶여 있고, 모델이 자기 작업을 스스로 리뷰하면 약함.",
+          "idea": "한 작업 안에서 모델 교체·페어링, 원격 머신에서 실행.",
+          "notes": []
+        },
+        {
+          "name": "Once UI 3.x",
+          "rank": "#10",
+          "url": "https://www.producthunt.com/products/once-ui-for-figma",
+          "tagline": "",
+          "summary": "AI 에이전트가 쓰고 검사하고 실행하는 디자인 시스템 — 오픈소스, 무료 옵션 있음.",
+          "pain": "코드는 쉽게 얻지만 브랜드에 맞는 코드는 어려움 — 에이전트가 쓴 UI가 디자인 시스템에서 이탈함.",
+          "idea": "압축된 규칙·컴포넌트 카탈로그·작업 번들을 MCP나 node_modules로 주고, 검증기(once-ui-validate-ai-code)가 바뀐 prop·hex 색상·인라인 스타일을 잡음. 메이커 측정: shadcn 대비 앱당 비용 중앙값 29%($0.34 vs $0.48).",
+          "notes": []
+        },
+        {
+          "name": "ABBYY FineParser",
+          "rank": "#13",
+          "url": "https://www.producthunt.com/products/abbyy-fineparser",
+          "tagline": "",
+          "summary": "LLM 토큰을 최대 40% 줄이는 셀프호스트 문서 파싱(메이커 주장) — 월 1,000페이지 무료 시작.",
+          "pain": "대부분 파서는 표·양식·레이아웃을 LLM이 보기 전에 평문으로 뭉개버림.",
+          "idea": "Docker 컨테이너 1개 + 평범한 HTTP API, 파일 POST→작업 폴링→결과 다운로드. 구조 보존 마크업 DocLang, 픽셀 단위 바운딩박스 JSON, 평문 중 선택, 200+ 언어, 문서가 자기 인프라를 안 떠남, 클라우드 계정 불필요.",
+          "notes": []
+        },
+        {
+          "name": "Wring 2.0",
+          "rank": "#14",
+          "url": "https://www.producthunt.com/products/wring",
+          "tagline": "",
+          "summary": "AI에 붙여넣기 전에 시크릿을 가리는 오프라인 Mac 메뉴바 도구 — $4.99 일시불, 계정·구독 없음(macOS 26+).",
+          "pain": "로그·cURL은 AI가 돕는 데 꼭 필요하지만 토큰·비밀번호가 잔뜩 섞여 있음.",
+          "idea": "Safe Context Prep — 붙여넣으면 시크릿으로 보이는 것을 표시하고, 뭘 가릴지 사용자가 정한 뒤 깨끗한 버전을 복사. 패턴 매칭이라 놓칠 수 있어 공유 전 직접 읽으라고 메이커가 명시. JWT·JSON·regex 등 개발 도구 12종, 네트워크 접근 없음.",
+          "notes": []
+        },
+        {
+          "name": "GoodHart Labs",
+          "rank": "#16",
+          "url": "https://www.producthunt.com/products/goodhart-labs",
+          "tagline": "",
+          "summary": "구매자가 하기 전에 임상 AI를 실시간 검증 — 생성된 주장을 환자 기록·임상 프로토콜과 대조하는 런타임 검증기.",
+          "pain": "답이 그럴듯하게 들리는데 인용한 근거가 주장을 뒷받침하지 못함. LLM 심사자 하나만으로는 부족하다는 게 메이커 연구 결론.",
+          "idea": "자체 모델 Preceptor-1 + 결정적 체크 + 실제 임상 AI 사례에서 찾은 실패 모드 라이브러리 결합. 주장이 뭘 확인해야 하는지 파악해 출력이 다룬 것·빠뜨린 것·인용 근거의 뒷받침 여부를 보고, 지지됨/반박됨/근거 더 필요 중 검사 가능한 판정 제시.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Wring의 \"붙여넣기 전 로컬 마스킹 + 최종 확인은 사람\"을 CK의 AI Security 실무 패턴으로 — 로그·cURL을 에이전트에 넘기기 전 오프라인 패턴 탐지→사람 승인→깨끗한 복사본이라는 3단계는 감사 증거(무엇을 가렸는지)와 함께 agentic SDLC의 컨텍스트 위생 게이트로 그대로 쓸 수 있음. 패턴 매칭의 한계를 메이커가 먼저 밝힌 점도 신뢰 설계 참고.",
+        "Agentrail+GoodHart Labs의 \"에이전트 성공 여부 계측 + LLM 심사자 단독 금지\"를 CK의 관측가능성·평가 설계로 — 에이전트 트래픽 분석/평가/게이트웨이와 결정적 체크+실패 모드 라이브러리 결합 판정은 CK의 AI 에이전트 QA 가이드 사이트와 SRE 메트인지션 가이드의 평가 축(성공률 SLO, 근거 뒷받침 여부)을 실측 지표로 만드는 재료.",
+        "polystatus.dev의 \"도메인 하나로 상태페이지 자동 생성\"을 CK의 SRE 포트폴리오 데모로 — 공개 서비스 자동 발견+업타임+TLS+제공자 장애 연동은 작은 팀이 상태페이지를 못 만드는 pain을 정면으로 찌르고, 여기에 인시던트 타임라인·에러 버짓 표시를 얹으면 CK의 관측가능성 툴 제작 축과 연결되는 최소 제품이 됨."
+      ]
     }
   ]
 }
