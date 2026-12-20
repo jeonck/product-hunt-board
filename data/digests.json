@@ -3449,6 +3449,97 @@
         "Agentrail+GoodHart Labs의 \"에이전트 성공 여부 계측 + LLM 심사자 단독 금지\"를 CK의 관측가능성·평가 설계로 — 에이전트 트래픽 분석/평가/게이트웨이와 결정적 체크+실패 모드 라이브러리 결합 판정은 CK의 AI 에이전트 QA 가이드 사이트와 SRE 메트인지션 가이드의 평가 축(성공률 SLO, 근거 뒷받침 여부)을 실측 지표로 만드는 재료.",
         "polystatus.dev의 \"도메인 하나로 상태페이지 자동 생성\"을 CK의 SRE 포트폴리오 데모로 — 공개 서비스 자동 발견+업타임+TLS+제공자 장애 연동은 작은 팀이 상태페이지를 못 만드는 pain을 정면으로 찌르고, 여기에 인시던트 타임라인·에러 버짓 표시를 얹으면 CK의 관측가능성 툴 제작 축과 연결되는 최소 제품이 됨."
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "theme": "\"에이전트를 어떻게 감시·검증·승인하나\" — 컴플라이언스 DB(ZizkaDB), 위성 인텔(Aureum), 노치에서 에이전트 감시 경쟁(Perch·Helmo), 내 PC에서 도는 개인 비서(Tarry), 내 모델·클라우드로 코드 리뷰(Rocky), 시뮬레이션 세계에서 에이전트 테스트(Hue), Next.js를 Cloudflare로(Upwind) 8축.",
+      "products": [
+        {
+          "name": "ZizkaDB",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/zizka-ai",
+          "tagline": "",
+          "summary": "AI 에이전트용 오픈소스 컴플라이언스 데이터베이스 — 모든 결정을 변조 탐지 가능한 기록으로 남김. 무료 옵션 있음.",
+          "pain": "대부분 에이전트 스택은 무슨 일이 있었는지만 로그하고, 왜 그랬는지는 기록하지 않음. 감사자는 변경 여부를 검증할 수 없음.",
+          "idea": "이벤트마다 암호학적 해시 체인, 세션 재생, 단계별 근거 제시. EU AI Act·DORA·GDPR 기록 보관(삭제 포함) 지원. Python/TypeScript SDK, 셀프호스트 또는 EU 관리형 클라우드. 은행·헬스케어·방위 대상 표방.",
+          "notes": []
+        },
+        {
+          "name": "Aureum",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/aureum-3",
+          "tagline": "",
+          "summary": "위성과 대화하기 — 지구에서 실제로 무슨 일이 일어나는지 추적. 무료 시작(카드 없음) 표기, Pro 플랜 별도.",
+          "pain": "위성 인텔은 40년 넘게 $1M+ 정부·기업 계약과 낡은 UX 뒤에 잠겨 있었고, 비싼 이미지를 주문·해독하는 데 시간·며칠이 걸림(메이커 설명).",
+          "idea": "자연어로 묻기, 광학+구름 뚫는 레이더(SAR) 이미지를 컴퓨터 비전으로 분석해 날짜 찍힌 위성 증거 첨부 리포트. 200+ 라이브 트래커(호르무즈 유조선, AI 데이터센터 등), 3D 지구·과거 재생·다음 위성 통과 알림, Pro는 API로 ChatGPT/Claude/Gemini 연동.",
+          "notes": []
+        },
+        {
+          "name": "Perch",
+          "rank": "#6",
+          "url": "https://www.producthunt.com/products/perch-15",
+          "tagline": "",
+          "summary": "AI 코딩 에이전트를 Mac 노치에 — 무료, 전체 기능 포함, 코드 GitHub 공개.",
+          "pain": "코딩 에이전트를 여러 개 돌리면 답을 기다리는 하나를 놓치기 쉬움.",
+          "idea": "에이전트가 끝나거나 사람을 필요로 하면 노치에서 방울이 떨어지고 에이전트별 소리로 구분. 호버하면 현재 단계·플랜 소진 시점 표시, 같은 파일 동시 편집 경고, 자리 비운 사이 한 일 재생. 로컬 파일만 읽고 로그인 전엔 네트워크 요청 없음, 프롬프트·코드 전송 없음 표방. 아직 공증(notarized) 안 됨, Apple silicon·macOS 14+.",
+          "notes": []
+        },
+        {
+          "name": "Helmo",
+          "rank": "#7",
+          "url": "https://www.producthunt.com/products/helmo",
+          "tagline": "",
+          "summary": "코딩 에이전트를 MacBook 노치에 — Perch와 같은 날 같은 자리 경쟁.",
+          "pain": "에이전트에 프롬프트를 주고 다른 일을 하다 오면 권한 프롬프트에서 내내 멈춰 있었거나, 터미널을 베이비시팅해야 함.",
+          "idea": "노치에 숨어 있다가 필요할 때 날개가 슬라이드아웃, 앱 전환 없이 도구 요청 허용/거부, Claude 질문 답변·계획 리뷰도 노치에서. 네이티브 Swift/AppKit + Rust 코어, 데몬·Electron 없음, 트랜스크립트 저장 없음. Claude Code·Codex·T3 Code + Grok Build·Cursor 등 훅.",
+          "notes": []
+        },
+        {
+          "name": "Tarry",
+          "rank": "#13",
+          "url": "https://www.producthunt.com/products/tarry",
+          "tagline": "",
+          "summary": "AI를 내 PC에서 돌리는 개인 비서 — 무료·오픈소스(MIT).",
+          "pain": "Claude Code·Codex는 코딩은 잘하지만 할 일·캘린더·북마크·메모 같은 하루 관리는 안 해줌.",
+          "idea": "폰으로 채팅하면 내 PC가 AI를 실행하고 결과가 할 일·북마크·캘린더·노트로 남음. 코어 PC 1대(macOS/Windows)에 Claude Code나 Codex + 자기 API 키 필요, PC 꺼져 있으면 AI 요청은 큐 대기(할 일·캘린더는 계속 동작). Gmail은 Google 검증 전까지 테스트 계정만, Ollama 지원 예정.",
+          "notes": []
+        },
+        {
+          "name": "Rocky",
+          "rank": "#14",
+          "url": "https://www.producthunt.com/products/rocky-2",
+          "tagline": "",
+          "summary": "내 모델·내 클라우드로 하는 AI 코드 리뷰.",
+          "pain": "코드 리뷰를 남의 모델·남의 인프라에 맡기면 모델 선택권과 실행 환경 통제권을 잃음.",
+          "idea": "GitHub PR 리뷰 + 샌드박스에서 앱을 실행해 브라우저에서 바뀐 것 확인. 리뷰 모델 선택, 자기 API 키(BYOK) 또는 선불 크레딧, 샌드박스는 AWS·Google Cloud·Azure·Fly.io 중 선택.",
+          "notes": []
+        },
+        {
+          "name": "Hue",
+          "rank": "#15",
+          "url": "https://www.producthunt.com/products/hue-5",
+          "tagline": "",
+          "summary": "시뮬레이션된 Gmail·Slack 등에서 AI 에이전트 테스트 — YC Fall 2026, 가입은 아직 콜 예약 방식, 공개 가격 없음.",
+          "pain": "이메일 보내고 CRM 고치고 환불하는 에이전트를 테스트하려면 실제 인박스에 풀어놓고 기도하거나, \"test\" 메일 3개짜리 테스트 계정을 써야 함.",
+          "idea": "회사(예: Gmail·Notion·Slack 쓰는 15인 스타트업)를 설명하면 시뮬레이션 앱을 만들고 수개월치 현실적 데이터를 채움. 운영 사고 후에는 에이전트 트레이스에서 상황을 재구축해 같은 시작점에서 재실행, 수정 확인·버전 비교. 창업자 중 한 명은 Datadog AI SRE 에이전트 PM 출신.",
+          "notes": []
+        },
+        {
+          "name": "Upwind",
+          "rank": "#16",
+          "url": "https://www.producthunt.com/products/upwind",
+          "tagline": "",
+          "summary": "Cloudflare Workers용 오픈소스 Next.js 런타임 — 무료 표기, 배포는 Workers Paid 필요.",
+          "pain": "Next.js 앱을 Cloudflare Workers에서 돌리면서 Turbopack과 Cache Components를 계속 쓰고 싶지만 기존 어댑터는 API 재구현(vinext)이나 standalone 출력 적응(OpenNext) 방식임.",
+          "idea": "공식 Next.js Adapter API로 자기 next build에서 라우트·프리렌더 페이지를 직접 가져옴. Vercel 사이트는 살려둔 채 로컬 3개 명령으로 시도, Cloudflare 계정 없이 미리보기·자동 체크, 코딩 에이전트용 복사 프롬프트 제공.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "ZizkaDB의 \"무슨 일이 아니라 왜 — 해시 체인 결정 기록 + 세션 재생\"을 CK의 AI Security·감사 실무 패턴으로 — 에이전트 결정마다 근거와 해시 체인을 남기고 삭제(erasure)까지 다루는 설계는 CK의 감사 증거(발견·근거·조치 추적) 프레임과 EU AI Act/DORA/GDPR 매핑을 agentic SDLC의 감사 로그 표준으로 구체화하는 재료.",
+        "Hue의 \"시뮬레이션 세계 + 트레이스에서 사고 재구축\"을 CK의 에이전트 QA·관측가능성 설계로 — 실제 계정을 건드리지 않고 같은 시작점에서 실패를 재현·비교하는 방식은 CK의 AI 에이전트 QA 가이드와 SRE 메트인지션 가이드의 평가 축(재현 가능성, 버전 비교)을 실측 절차로 만드는 핵심 패턴. Datadog AI SRE 출신 창업자라는 점도 SRE 관점 참고.",
+        "Perch·Helmo의 \"노치에서 승인 대기 감시\" 경쟁을 CK의 agentic SDLC 운영 UX로 — 권한 프롬프트에서 멈춘 에이전트를 놓치는 pain은 멀티 에이전트 작업의 실제 병목이고, 로컬 파일만 읽고 네트워크 없음(Perch)·트랜스크립트 저장 없음(Helmo) 같은 프라이버시 설계와 같은 파일 동시 편집 경고는 CK가 에이전트 관측 툴을 만들 때 그대로 가져올 체크리스트."
+      ]
     }
   ]
 }
