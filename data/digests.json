@@ -3540,6 +3540,97 @@
         "Hue의 \"시뮬레이션 세계 + 트레이스에서 사고 재구축\"을 CK의 에이전트 QA·관측가능성 설계로 — 실제 계정을 건드리지 않고 같은 시작점에서 실패를 재현·비교하는 방식은 CK의 AI 에이전트 QA 가이드와 SRE 메트인지션 가이드의 평가 축(재현 가능성, 버전 비교)을 실측 절차로 만드는 핵심 패턴. Datadog AI SRE 출신 창업자라는 점도 SRE 관점 참고.",
         "Perch·Helmo의 \"노치에서 승인 대기 감시\" 경쟁을 CK의 agentic SDLC 운영 UX로 — 권한 프롬프트에서 멈춘 에이전트를 놓치는 pain은 멀티 에이전트 작업의 실제 병목이고, 로컬 파일만 읽고 네트워크 없음(Perch)·트랜스크립트 저장 없음(Helmo) 같은 프라이버시 설계와 같은 파일 동시 편집 경고는 CK가 에이전트 관측 툴을 만들 때 그대로 가져올 체크리스트."
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "theme": "\"에이전트 여럿을 어떻게 조율·감시하나\" — 의도 충돌을 코드 전에 잡기(Foremerge), Mac을 달구는 에이전트 찾기(WhatsUp), 일 전체를 맡는 AI 팀원(Tembo Bots), 팀 공용 AI 직원(OpenWaka), 로그인 웹에서 에이전트 행동(AgentWeb), 고객 인터뷰 자동화(Koji), 레포 안 디자인(Elyx·Cape) 8축.",
+      "products": [
+        {
+          "name": "Koji",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+          "tagline": "",
+          "summary": "Claude에서 돌리는 자율 리서치 팀 — 실제 고객을 루프에 유지. 스터디 발행 무료 표기.",
+          "pain": "제품 성장이 멈추면 가격·온보딩·기능 누락 같은 추측 목록만 남고, 충분한 사용자와 얘기하려면 몇 주가 걸려 결국 감으로 고름(메이커 설명).",
+          "idea": "리서치 리드가 한 줄로 스터디 작성, 리크루터가 링크·메일·전화로 초대, 인터뷰어가 음성·채팅·전화로 각자 언어로 묻고 모호하면 왜인지 되묻고, 애널리스트가 이유·인원수·원문 인용·다음 수정을 제시. Claude·ChatGPT·Cursor에서 동작, 상위 발견을 티켓으로 변환.",
+          "notes": []
+        },
+        {
+          "name": "Elyx",
+          "rank": "#8",
+          "url": "https://www.producthunt.com/products/elyx-2",
+          "tagline": "",
+          "summary": "레포 안에서 디자인하기 — 손으로 또는 어떤 AI 에이전트로든. 에디터·CLI 무료.",
+          "pain": "디자인 도구는 개발자에게 그림을 넘기려고 만들어졌는데, 에이전트 시대에는 에이전트가 코드 쓰는 자리에서 읽고 고치고 렌더링할 수 있는 디자인이 필요함.",
+          "idea": "모든 화면이 Git 레포 안 코드 옆에 읽을 수 있는 .elyx 파일로 존재. 무한 캔버스에서 방향 비교, 내장 에이전트(Jets)나 Claude Code·Codex 등 외부 에이전트 CLI로 실행, 가입 없이 댓글 가능한 링크 공유. Sketch 공동창업자들이 제작.",
+          "notes": []
+        },
+        {
+          "name": "Tembo Bots",
+          "rank": "#9",
+          "url": "https://www.producthunt.com/products/tembo-bots",
+          "tagline": "",
+          "summary": "QA·온콜 같은 일 전체를 맡는 AI 팀원 고용 — 무료 체험 표기.",
+          "pain": "코딩 에이전트를 여럿 돌리다 보면 세션 시작·질문 답변·빌드 재실행·리뷰 코멘트 팔로업으로, 소프트웨어를 만드는 게 아니라 에이전트들의 풀타임 매니저가 됨(메이커 설명).",
+          "idea": "개별 세션 관리 대신 봇 하나가 QA·온콜·마이그레이션 같은 일 전체를 소유하고 자기 에이전트 스웜을 오케스트레이션, PR을 리뷰까지 팔로우, 빌드 실패·새 Sentry 이슈 같은 이벤트에 반응, 입력이 필요할 때만 질문. Claude Code·Codex·Cursor와 기존 AI 구독 그대로 사용.",
+          "notes": []
+        },
+        {
+          "name": "OpenWaka",
+          "rank": "#10",
+          "url": "https://www.producthunt.com/products/openwaka",
+          "tagline": "",
+          "summary": "팀 전체를 위한 오픈소스 AI 직원 — Viktor의 오픈소스 대안 표방, 무료 표기.",
+          "pain": "사람마다 봇을 따로 두면 스킬·문서·연결 앱 설정을 반복해야 하고, 팀 공용 맥락이 쌓이지 않음.",
+          "idea": "Slack·WhatsApp·Telegram에서 @멘션으로 일 위임, 1,700+ 앱 연동과 6,000+ 외부 데이터 API(메이커 주장), 공유 스킬·팀 메모리, Vercel 셀프호스트로 모델 선택. 되돌리기 어려운 행동(전송·삭제·결제·반복 작업)은 채팅에서 구성원 승인 대기, 대화 기록은 구성원 간 넘어가지 않음.",
+          "notes": []
+        },
+        {
+          "name": "AgentWeb",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/agentweb-3",
+          "tagline": "",
+          "summary": "로그인된 웹 전반에서 에이전트의 행동 레이어 — 무료 시작 표기.",
+          "pain": "실제 일은 대부분 로그인 뒤, API 없는 사이트, 자동 트래픽을 막는 사이트에서 일어나고, 브라우저·컴퓨터 유즈 팀은 그 싸움에 시간을 많이 씀(메이커 설명).",
+          "idea": "API 없는 사이트에서 고객 대신 행동, LinkedIn·Amazon처럼 API 있는 곳은 공식보다 깊은 API 구축, 봇 보호 통과 표방. 하나의 MCP 서버나 REST API로 연결하고, 완료된 행동마다 실제로 일어났음을 증명하는 영수증(receipt) 반환으로 검증 가능.",
+          "notes": []
+        },
+        {
+          "name": "Cape",
+          "rank": "#14",
+          "url": "https://www.producthunt.com/products/cape-2",
+          "tagline": "",
+          "summary": "에이전트와 사람이 함께 디자인하는 비주얼 캔버스 — 로컬 파일·MCP 호출 무료·무제한, 계정 불필요.",
+          "pain": "디자인 파일이 커지면 느려지고 파일이 너무 커서 작업을 잃을 수 있다는 경고까지 뜨며, 쪼개다 보면 \"그거 어느 파일에 있지?\"가 됨(메이커 설명).",
+          "idea": "Rust 네이티브 Mac 앱, 디자인은 HTML·CSS로 내 Mac에 저장, 프레임 600개 이상 한 파일에서도 대기 없이 이동 표방. Claude Code·Cursor·Codex에 화면 3버전을 나란히 디자인시키고, 레이어를 직접 고치거나 핀 댓글, 프레임을 골라 자기 컴포넌트로 빌드 지시. 메이커 자체 측정으로 Figma 대비 약 절반 시간·Paper 대비 토큰 82% 절감 주장.",
+          "notes": []
+        },
+        {
+          "name": "Foremerge",
+          "rank": "#20",
+          "url": "https://www.producthunt.com/products/foremerge",
+          "tagline": "",
+          "summary": "코드 충돌 전에 의도 충돌 잡기 — 로컬 오픈소스 무료, 클라우드 호스팅 신규 출시.",
+          "pain": "한 레포에 코딩 에이전트 여럿을 돌리면 서로의 작업을 되돌리거나 충돌시킴(메이커 설명).",
+          "idea": "에이전트가 코드 쓰기 전에 바꿀 것과 범위를 Foremerge 스토어에 먼저 커밋, 계획이 부딪히면(예: 한쪽은 PaymentService 교체, 다른 쪽은 확장) 워크트리가 깨끗할 때 양쪽에 HIGH 발견과 설명 전달. 잠금 없음(조언형 클레임), 벤더 간 공유(Claude Code·Codex·Cursor), 테스트 통과 주장을 그대로 받지 않고 직접 체크 실행, 탐지 경로에 모델 없음(같은 입력 같은 발견). 메이커 자체 벤치마크: 조율 없으면 72개 머지 중 68개 깨짐, Foremerge 사용 시 2개.",
+          "notes": []
+        },
+        {
+          "name": "WhatsUp",
+          "rank": "#21",
+          "url": "https://www.producthunt.com/products/whatsup",
+          "tagline": "",
+          "summary": "Mac을 달구는 AI 에이전트 찾기 — 무료·오픈소스, macOS 26+.",
+          "pain": "에이전트들이 일하는 소리는 들리는데 어느 놈인지 모름. Activity Monitor를 열면 \"node\"라는 프로세스만 잔뜩이고 원래 질문(지금 뭐가 돌고 있나)에 답이 없음(메이커 설명).",
+          "idea": "메뉴바 앱이 작업을 시작한 에이전트 아래에 묶어 표시, 빌드의 CPU·메모리 확인, 통화 중 얼렸다가 재개(세션 죽이지 않음), 포트 3000을 누가 잡았는지 보고 Stop. Claude Code·Codex·Cursor·Windsurf·Gemini CLI·Copilot·OpenCode·Pi와 Ollama·LM Studio 로컬 모델 추적.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Foremerge의 \"의도 먼저 커밋, 잠금 없는 조언형 클레임, 탐지 경로에 모델 없음\"을 CK의 agentic SDLC 설계 원칙으로 — 멀티 에이전트 충돌을 머지 시점이 아니라 계획 시점에 잡고, 결정적(deterministic) 탐지라 감사·재현이 되는 구조는 CK의 AI 에이전트 QA 가이드와 감사 실무(발견·근거·조치 추적)에 그대로 얹을 패턴. 테스트 통과 주장을 직접 검증하는 점도 같은 축.",
+        "WhatsUp의 \"프로세스를 시작한 에이전트로 귀속(attribution)\"을 CK의 관측가능성 툴 제작 아이디어로 — node 프로세스 나열이 아니라 에이전트 단위로 CPU·메모리·포트를 묶고 얼리기/재개까지 주는 것은 로컬 에이전트 관측의 최소 단위이고, 어제 Perch·Helmo의 승인 감시와 합치면 \"누가, 뭘, 얼마나 쓰며, 어디서 멈췄나\"를 한 화면에 모으는 CK식 에이전트 관측 대시보드 재료.",
+        "AgentWeb의 \"행동마다 영수증(receipt) 반환\"과 OpenWaka의 \"되돌리기 어려운 행동은 승인 대기\"를 CK의 AI Security 프레임으로 — 로그인 웹에서 봇 보호를 통과해 행동하는 에이전트일수록 검증 가능한 실행 증거와 승인 게이트가 핵심 통제이고, 이 둘을 묶으면 CK가 말하는 에이전트 거버넌스(승인·증거·추적)의 구체 사례 세트가 됨. 단, 봇 보호 통과 자체는 약관·보안 검토가 필요한 지점으로 분리해 볼 것."
+      ]
     }
   ]
 }
