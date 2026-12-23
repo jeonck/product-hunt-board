@@ -3722,6 +3722,97 @@
         "Hinode의 \"유휴 15분 자동 일시정지 + 디스크 유지 + MCP로 에이전트가 직접 붙임\"을 CK의 클라우드 비용 최적화 경험(AKS 유휴 자원 스케줄링)과 연결 — GPU 비용 통제의 단위가 스케줄이 아니라 작업 완료·유휴 감지로 내려간 사례로, NVIDIA HPC·Apple Cloud Efficiency 면접에서 FinOps 감각을 보여주는 최신 사례로 인용 가능.",
         "STACK의 \"에이전트 전용 신원·지갑 + 구매마다 승인 + 지출 상한\"과 Ample의 \"지출 상한 기본 켜짐\"을 CK의 한영 FAQ 챗봇·소상공인 에이전트 설계에 접목 — 사장님 계정을 직접 주지 않고 에이전트 전용 신원과 승인 게이트를 분리하는 패턴이 CK의 매직링크 승인 구조와 같은 축이라, 제품 설계 원칙으로 명문화할 재료."
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "theme": "\"에이전트에게 권한을 어떻게 나눠줄 것인가\" — 도구 호출 승인·감사 로그(Lelu), 브라우저 행동 게이트(Browser use Permission Layer), 맥에 남은 API 키 탐지(Snugward), 클라우드에서 계속 도는 코딩 에이전트(Statefold), 버그 녹화→근본원인·PR(TraceX), 오픈웨이트 프론티어 모델(Mistral 5), 편집 가능한 AI 캔버스(Playyy), 내 Cloudflare 계정에서 도는 메일(GentleMail) 8축.",
+      "products": [
+        {
+          "name": "Playyy",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/playyy",
+          "tagline": "",
+          "summary": "디자인·덱·사이트를 한 AI 캔버스에서 편집 가능하게 생성 — 무료 시작.",
+          "pain": "런치 직전 \"작은 수정 하나만\"이 오면 소셜 포스트·제품 비주얼·슬라이드·랜딩 페이지의 같은 헤드라인을 전부 손으로 맞춰야 하고, 그래도 한 세트처럼 보이기 어려움(메이커 설명).",
+          "idea": "제품 사진이나 아이디어 하나로 캠페인 세트를 만들고, 생성 후에도 실제 레이어 단위로 단어·사진·도형을 직접 수정하거나 한 부분만 지목해 바꾸면 나머지는 유지. 웹사이트 URL을 넣으면 로고·색·폰트를 가져와 전 자산에 적용, PDF·Word·PowerPoint·Excel을 편집 가능한 자산으로 변환.",
+          "notes": []
+        },
+        {
+          "name": "Mistral 5",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/mistral-7b",
+          "tagline": "",
+          "summary": "에이전트·코딩 워크로드용 오픈웨이트 프론티어 모델 — Nano·Flash 프리뷰 공개.",
+          "pain": "프론티어급 성능은 크고 비싼 모델에 묶여 있어, 에이전트처럼 호출이 많은 워크로드에서는 비용과 배포 제약이 먼저 걸림.",
+          "idea": "NVIDIA와 개발한 초효율 오픈 모델 2종(NemoChonks — Mistral 5 Nano·Flash)으로 훨씬 작은 크기·비용에 프론티어급 성능을 표방. 사이버 방어에 강하고 악성 작업 거부율이 업계 최고 수준이라는 메이커 주장, 유연한 오픈웨이트 라이선스로 프리뷰 제공.",
+          "notes": []
+        },
+        {
+          "name": "Lelu",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/lelu-ai",
+          "tagline": "",
+          "summary": "AI 에이전트 도구 호출에 사람 승인 + 감사 로그 — MIT 오픈소스, 로컬 실행.",
+          "pain": "에이전트에게 프로덕션 접근을 주면 어떤 도구 호출이 어떤 인자로 실행됐는지 통제·증명이 안 됨. 승인한 $420 환불이 다른 환불로 재사용될 수 있는 구조가 문제.",
+          "idea": "MCP 서버 앞에 프록시로 서서 모든 도구 호출을 허용·거부·사람 보류·더 안전한 행동으로 교체 중 하나로 판정. 승인은 그 정확한 인자에만 묶이고, 모든 결정은 서명·해시체인 감사 로그에 남아 오프라인 검증 가능. Claude Code·Cursor 등 MCP 클라이언트와 TypeScript·Python·Go SDK 지원, 계정 없이 한 명령으로 실행.",
+          "notes": []
+        },
+        {
+          "name": "Statefold",
+          "rank": "#17",
+          "url": "https://www.producthunt.com/products/statefold-2",
+          "tagline": "",
+          "summary": "Claude Code·Codex를 내 플랜 그대로 클라우드에서 계속 실행 — GitHub/GitLab 연결 시 머신 시간 $10 무료.",
+          "pain": "에이전트가 끝나려면 노트북을 밤새 열어둬야 하고, CI 실패 로그를 채팅에 붙여넣다 머신을 바꾸면 스레드가 끊김(메이커 설명).",
+          "idea": "에이전트마다 전용 클라우드 컴퓨터와 끊기지 않는 대화 하나를 주고, 이미 내는 구독/API 키로 실행. CI 실패·리뷰 코멘트가 오면 같은 스레드에서 이어받아 폰에서 리뷰·머지. 릴리스·빌링 같은 상시 업무를 맡는 Leads 스레드, 최대 100개 에이전트로 쪼개는 Swarms 추가.",
+          "notes": []
+        },
+        {
+          "name": "TraceX",
+          "rank": "#20",
+          "url": "https://www.producthunt.com/products/tracex",
+          "tagline": "",
+          "summary": "버그를 녹화하면 근본원인과 수정 PR까지 — 프라이빗 베타 무료.",
+          "pain": "버그 리포트가 \"체크아웃이 안 돼요\" 수준이라 어느 페이지에서 뭘 눌렀는지부터 다시 캐물어야 함.",
+          "idea": "화면을 녹화하며 말로 설명하면 재현 단계(타임스탬프), 본·들은 오류, 화면 속 ID·URL을 뽑아내고, DB·코드·로그를 읽기 전용으로 조사해 근거 붙은 근본원인과 수정 PR, 답장 초안까지 반환. 녹화는 읽은 뒤 삭제, 실행 전 정리본 편집 가능. 에러 트래킹과 MCP 서버도 추가.",
+          "notes": []
+        },
+        {
+          "name": "Snugward",
+          "rank": "#21",
+          "url": "https://www.producthunt.com/products/snugward",
+          "tagline": "",
+          "summary": "맥에 남은 유출 API 키 탐지 + 정리 — 키 스캔 무료 오픈소스, 앱 $5 일회성.",
+          "pain": "코드·git 히스토리·.env 어딘가에 살아 있는 API 키가 방치돼 있어도 본인은 모름.",
+          "idea": "한 번의 스캔으로 코드·git 히스토리·.env의 유출 키와 보안 설정·시작 항목·AI 에이전트를 점검, 찾은 시크릿은 마스킹하고 고치는 법을 설명. 승인한 정크만 삭제, 다음 유출은 git 커밋 시점에 차단. 전부 맥 로컬 실행, 계정·텔레메트리 없음(온라인 체크는 켤 때만). Apple 실리콘·macOS 14+, 아직 Apple 공증 전.",
+          "notes": []
+        },
+        {
+          "name": "Browser use Permission Layer for agents",
+          "rank": "#23",
+          "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+          "tagline": "",
+          "summary": "브라우저 에이전트는 자유롭게, 결제·전송·삭제 앞에서는 승인 — 무료 오픈소스.",
+          "pain": "브라우저를 모는 에이전트는 읽기·탐색과 결제·전송·삭제·약관 동의를 같은 권한으로 수행해, 되돌릴 수 없는 행동까지 무승인으로 나갈 수 있음.",
+          "idea": "모든 브라우저 행동 앞에 게이트를 세워 읽기·스크롤·탐색·일반 입력은 통과, 결제·전송·삭제·업로드·약관 동의는 멈춰서 승인 요청. 무료 고정 규칙이 대부분을 즉시 판정하고 나머지는 작은 모델이 판단, 모델 오류·타임아웃·지출 상한 초과 시에는 무조건 사람에게 묻는 fail-closed. 모든 결정은 감사 로그에 기록. 메이커 측정: 기록된 1,060개 스텝에서 위험 스텝 전부 포착, 오탐 1,000스텝당 6.6건. Claude Code 훅·MCP 프록시·Playwright로 연결.",
+          "notes": []
+        },
+        {
+          "name": "GentleMail",
+          "rank": "#30",
+          "url": "https://www.producthunt.com/products/gentlemail",
+          "tagline": "",
+          "summary": "내 Cloudflare 계정에서 도는 오픈소스 메일 플랫폼 — MIT, 좌석 과금 없음.",
+          "pain": "도메인·제품마다 전문 메일 주소가 늘수록 좌석 단위 과금과 외부 업체에 메일 데이터를 맡기는 구조가 부담됨.",
+          "idea": "본인 Cloudflare 계정에 배포하면 모든 도메인의 웹메일, 앱용 API·서명 웹훅, MCP로 Claude·ChatGPT가 메일 검색·읽기·답장까지 가능. 캠페인은 본인 Amazon SES로 발송, 메일은 본인 DB·스토리지에 보관. 도메인·메일박스 무제한에 Cloudflare Workers Paid 월 $5부터.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Lelu의 \"승인은 정확한 인자에만 묶인다 + 서명·해시체인 감사 로그\"와 Browser Permission Layer의 \"읽기는 통과, 되돌릴 수 없는 행동만 게이트, 판단 불가 시 fail-closed\"를 CK의 에이전트 거버넌스 프레임에 그대로 접목 — CK의 발송 전 확인 규칙과 한영 FAQ 챗봇의 매직링크 승인을 같은 축(행동 등급 분류 → 승인 바인딩 → 감사 증거)으로 명문화하면 AI Security 글·면접에서 바로 쓸 수 있는 설계 원칙이 됨.",
+        "TraceX의 \"버그 녹화 → 재현 단계·ID 추출 → 읽기 전용 조사 → 근거 붙은 근본원인 + PR\"을 CK의 관측가능성·SRE 경험과 연결 — 조사 에이전트의 권한을 읽기 전용으로 제한하고 주장마다 증거를 붙이는 구조는 CK가 말하는 얇은 표준(thin standard) 위에 팀별 구현을 얹는 방식의 인시던트 대응 버전이라, agentic SDLC 파이프라인의 장애 대응 단계 설계 재료로 쓸 수 있음.",
+        "GentleMail의 \"내 Cloudflare 계정 + MCP 메일 + 좌석 과금 없음\"을 CK의 한영 FAQ 챗봇·소상공인 도구 설계에 접목 — CK가 이미 정한 Cloudflare + API 키 + 비공개 장부 구조와 같은 결이라, 사장님 메일을 외부 SaaS에 맡기지 않고 본인 계정에 두는 패턴을 제품의 데이터 소유권 셀링 포인트로 확장할 수 있음."
+      ]
     }
   ]
 }
