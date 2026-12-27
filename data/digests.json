@@ -3995,6 +3995,97 @@
         "LangChain raven-1의 \"궤적 평가 + 답마다 증거 구간 제시\"를 CK의 관측가능성 툴 제작에 접목 — 트레이스를 다 읽는 대신 루프·답답함·도구 오용 같은 질문을 한 번에 던지고 근거 구간으로 검증하는 구조는, CK가 만드는 점검·다이제스트 에이전트들의 사후 평가 레이어(판정 + 증거 링크)로 옮길 수 있음.",
         "Creature Lab의 \"밀침·경사·모터 약화·명령 지연을 주입하고 넘어짐을 회귀 테스트로 보관\"을 CK의 Physical AI 원고와 SRE 장애 주입 관점에 접목 — 엣지 장애 모드·안전 정지·롤백을 한 번의 시연이 아니라 반복 가능한 회귀 자산으로 남기는 틀로 쓰면, 원고의 현장 SLO·롤백 논의에 구체적인 검증 방법이 붙음."
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "\"에이전트에게 무엇을 맡기고, 그 결과를 무엇으로 검증할 것인가\" — 한 채팅으로 60초 영상을 만드는 Flow Agent, 도구 간 공유 메모리 Second Brain, 익스플로잇·패치를 다루는 GPT-6.2 Cyber, 에이전트도 읽는 관측가능성 Loglane, 사람·에이전트가 같은 모델을 만지는 SolidCraft, worktree 격리·스펙 기반 ThinkRail, 디자인-코드 양방향 스킬 Stitch Skills, 바이브코딩 앱 출시 전 점검 Mr Bugsy의 8축.",
+      "products": [
+        {
+          "name": "Google Flow Agent",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/google-flow",
+          "tagline": "",
+          "summary": "한 번의 채팅으로 음성·음악 포함 최대 60초 멀티샷 영상을 기획·생성·편집하는 Flow 에이전트 — Google AI Ultra 데스크톱 웹 얼리 액세스.",
+          "pain": "짧은 영상 하나에도 샷 구성·내레이션·음악·자막·로고 애니메이션을 도구마다 따로 만들고, 한 장면만 고쳐도 전체를 다시 만들어야 함.",
+          "idea": "샷 리스트 작성부터 내레이션 음성, Lyria 사운드트랙, 로고·텍스트 애니메이션까지 한 채팅에서 처리하고, \"이 샷 교체\", \"제목 수정\" 같은 부분 수정만 반영. 16:9·9:16·1:1 내보내기, 2027년 초 확대 예정.",
+          "notes": []
+        },
+        {
+          "name": "Second Brain for AI 4.2",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "tagline": "",
+          "summary": "Claude·ChatGPT·Cursor·Copilot이 같은 메모리를 읽는 오픈소스 공유 메모리 — 무료·MIT, 본인 Cloudflare 계정에 저장.",
+          "pain": "대화가 끝나면 프로젝트·결정·선호가 사라지고, 도구마다 처음부터 다시 설명해야 하며, 잘못 저장된 기억을 되돌리거나 바뀐 사실의 이력을 볼 방법이 없음.",
+          "idea": "의미 기반 검색·중복 감지·웹 UI에 더해, 채팅 안에서 여는 읽기 전용 Memory Explorer, 모든 변경의 Undo(삭제분 14일 휴지통), 옛 값을 이력으로 남겨 특정 날짜 기준 조회, 주제가 나오면 자동으로 뜨는 상시 지시, 숨은 지시로 보이는 저장분은 해제 전까지 회수 보류.",
+          "notes": []
+        },
+        {
+          "name": "GPT-6.2 Cyber",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/openai",
+          "tagline": "",
+          "summary": "익스플로잇 발견·패치·바이너리 분석을 위한 OpenAI 보안 모델 — Daybreak 프로그램 신청제, 일반 공개 아님.",
+          "pain": "소스 없는 바이너리·펌웨어 취약점 연구와 패치 검증은 전문가 시간이 많이 들고, 강한 보안 모델은 악용 위험 때문에 아무에게나 열 수 없음.",
+          "idea": "컴파일된 바이너리·펌웨어 분석·패치, 실기기·자체 에뮬레이터에서 수정 검증, 보안 경계를 넘는 취약점 체이닝, 위협 모델만으로 작업. OpenAI 설명 기준 ExploitBench Plus 82.7%. 접근은 Daybreak Red/Blue 등급제 + 계정 보안·악용 모니터링·고위험 활동 차단, 암호 관련 제한 유지.",
+          "notes": []
+        },
+        {
+          "name": "Loglane",
+          "rank": "#4",
+          "url": "https://www.producthunt.com/products/polylane",
+          "tagline": "",
+          "summary": "사람과 코딩 에이전트가 같은 증거를 보는 무료 오픈소스 관측가능성 — OpenTelemetry 로그·트레이스·메트릭 통합.",
+          "pain": "느린 요청 하나 디버깅에도 대시보드를 오가며 텔레메트리를 채팅에 복사해 붙여야 하고, 에이전트는 그 증거를 직접 보지 못함.",
+          "idea": "느린 요청에서 어느 서비스·의존성이 잡았는지, 마지막 배포 후 무엇이 바뀌었는지를 한곳에서 보고, 코딩 에이전트가 MCP로 같은 데이터를 기본 읽기 전용으로 조회. 본인 Cloudflare 계정·R2 버킷에 이벤트를 두거나 Loglane Cloud 얼리 액세스 사용.",
+          "notes": []
+        },
+        {
+          "name": "SolidCraft",
+          "rank": "#6",
+          "url": "https://www.producthunt.com/products/solidcraft",
+          "tagline": "",
+          "summary": "사람과 코딩 에이전트가 같은 라이브 파라메트릭 모델을 만지는 무료 오픈소스 3D CAD — Windows·macOS·Linux·웹.",
+          "pain": "\"그 구멍을 왼쪽으로 3mm\" 같은 지시를 텍스트로 설명하면 에이전트가 엉뚱한 형상을 고르고, 사람이 직접 고친 치수가 재생성 과정에서 덮일 수 있음.",
+          "idea": "구멍을 직접 선택해 지시하거나 치수를 손으로 바꾸면 그 값이 에이전트가 보는 새 치수가 되는 양방향 편집 — 수동 편집을 지우는 재생성 단계 없음. Claude Code·Codex 연결, MCP 지원. 파라미터 변경 시 후속 형상이 깨지는 문제는 댓글에서 지적됨.",
+          "notes": []
+        },
+        {
+          "name": "ThinkRail",
+          "rank": "#7",
+          "url": "https://www.producthunt.com/products/thinkrail",
+          "tagline": "",
+          "summary": "쓸수록 좋아지는 에이전틱 IDE — git worktree 격리 워크스페이스 + 스펙 기반 개발, 무료.",
+          "pain": "여러 에이전트를 동시에 돌리면 같은 파일을 건드리고, 무엇을 하기로 했는지·무엇을 배웠는지 추적과 리뷰가 어려움. 댓글에서는 학습된 규칙이 어디에 저장되고 잘못 배운 규칙을 고칠 수 있는지가 신뢰의 관건으로 지적됨.",
+          "idea": "Pi 기반 최소 하니스 위에 에이전트별 worktree 격리, Spec-Driven Development, 작업 추적·통제·리뷰 레이어를 얹음. 작업 중 방향이 바뀔 때 스펙이 갱신되는지, 워크스페이스별 모델·비용을 볼 수 있는지는 댓글 질문으로 남아 있음.",
+          "notes": []
+        },
+        {
+          "name": "Google Stitch Skills",
+          "rank": "#9",
+          "url": "https://www.producthunt.com/products/stitch-by-google",
+          "tagline": "",
+          "summary": "코딩 에이전트에 Google Stitch 디자인 능력을 주는 오픈소스 스킬 16개 — 디자인·개발·유틸리티 3개 플러그인 번들, 무료.",
+          "pain": "AI로 인터페이스를 생성하는 속도는 빨라졌지만 디자인과 코드 사이 일관성 유지가 여전히 어려움.",
+          "idea": "자연어로 UI 생성·다듬기, Stitch 화면을 재사용 가능한 React·React Native 컴포넌트로 변환, 기존 프론트엔드 코드에서 디자인 시스템 추출, 에이전트용 DESIGN.md 생성, Remotion 워크스루 영상까지 양방향 워크플로. Claude Code·Codex·Cursor·Antigravity·Copilot 지원.",
+          "notes": []
+        },
+        {
+          "name": "Mr Bugsy",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/mr-bugsy",
+          "tagline": "",
+          "summary": "바이브코딩 앱 출시 전 점검 도구 — Codex·Claude Code 안에서 제품 엔지니어·FDE·보안 리뷰어 역할, 무료·오픈소스·로컬 실행.",
+          "pain": "AI에게 앱 동작을 설명해도 퇴사자 접근 권한 잔존, 비밀번호 변경 후 세션 유지, 데이터 삭제 의무, 결제 후 구독 미활성화 같은 구멍은 사양에 안 적혀 있어 그대로 출시됨.",
+          "idea": "놓친 항목을 보여주고, 무엇부터 고칠지 우선순위를 매기고, 수정이 실제로 동작하는지 확인하는 방법까지 제시.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Loglane의 \"사람과 에이전트가 같은 텔레메트리 증거를 보고, 에이전트 조회는 기본 읽기 전용 MCP\"를 CK의 관측가능성 툴 제작·SRE 축에 접목 — 느린 요청에서 의존성·배포 변경까지 한 화면으로 잇고 에이전트에게는 읽기 전용 질의만 여는 구조는, CK가 만드는 점검 에이전트의 증거 조회 레이어(조회와 조치의 권한 분리)로 그대로 옮길 수 있음.",
+        "Mr Bugsy의 \"사양에 안 적힌 구멍(퇴사자 권한·세션·삭제 의무·구독 활성화)을 출시 전에 짚고 수정 검증법까지 제시\"와 GPT-6.2 Cyber의 등급제 접근·악용 모니터링을 CK의 AI Security·agentic SDLC 축에 접목 — CK의 발송 전 확인·파서 검증 규칙을 \"에이전트 산출물의 출시 전 체크리스트 + 검증 방법\"으로 일반화하면 면접과 AI Security 글에서 쓸 수 있는 통제 모델이 됨.",
+        "Second Brain의 \"숨은 지시로 보이는 저장분은 해제 전까지 회수 보류 + 변경 Undo·이력 조회\"를 CK의 에이전트 메모리·다이제스트 운영에 접목 — 장기 메모리에 오염된 지시가 들어와도 자동 회수되지 않게 격리하고, 사실 변경은 덮어쓰지 않고 이력으로 남기는 규칙은 CK의 메모리 운영 원칙으로 명문화할 가치가 있음."
+      ]
     }
   ]
 }
