@@ -4177,6 +4177,97 @@
         "Reverse API Engineer의 \"트래픽 기록 → 타입 클라이언트·MCP 생성, 민감 캡처는 치환 후 로컬 모델\"을 CK의 AI Security 축에 접목 — 에이전트에게 웹사이트를 도구로 줄 때 자격증명 치환·격리 실행·약관 확인을 기본값으로 두는 체크리스트로 만들면 면접과 AI Security 글 소재가 됨.",
         "Blood Browser의 \"Chromium 없이 26MB로 크롤링, 단 TLS 미감사라 비밀 금지\"를 CK의 관측가능성·수집 파이프라인에 접목 — 공개 페이지 수집은 경량 브라우저로 비용을 줄이고, 인증·비밀이 닿는 경로는 검증된 브라우저로 분리하는 2단 수집 구조로 설계 가능."
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "theme": "\"에이전트에게 목표와 경계를 주고, 결과를 검증할 것인가\" — 목표 지표로 스스로 고치는 Lanes, 결제 에이전트 사전 스트레스테스트 World Model, 이미지 grep visiongrep, 프로젝트 간 대화 Claude Cross-Project Messaging, 통화 약속을 청구까지 잇는 Conjuro, 생각하게 만드는 AI 튜터 NotClass, 542개 무료 레슨 AI Engineering from Scratch, 아이폰 회의 노트 Willow의 8축.",
+      "products": [
+        {
+          "name": "Lanes by Polylane",
+          "rank": "#1",
+          "url": "https://www.producthunt.com/products/polylane",
+          "tagline": "",
+          "summary": "목표 지표(예: 체크아웃 300ms 이하)를 주면 메트릭·로그·코드를 뒤져 수정 PR을 열고 회복 여부를 확인하는 자율 에이전트.",
+          "pain": "성능·에러·클라우드 비용이 서서히 나빠져도 사람이 알아채고 고치기까지 늦고, 리뷰 에이전트는 작은 PR을 쏟아 노이즈가 됨(댓글 지적). 지표 노이즈에 반응할지, 서로 다른 Lane의 PR이 충돌할지도 쟁점.",
+          "idea": "일회성 작업이 아니라 지속 목표를 계약으로 주고, 드리프트 시 조사→PR→지표 회복 검증까지 루프를 닫음. 에러·클라우드 비용·가입 이탈에도 각각 Lane 배치 가능.",
+          "notes": []
+        },
+        {
+          "name": "Willow Notetaker for iOS",
+          "rank": "#2",
+          "url": "https://www.producthunt.com/products/willow-voice",
+          "tagline": "",
+          "summary": "아이폰 Willow 앱에서 회의 노트를 기록하고 전사·결정·액션 아이템을 다시 보거나 놓친 내용을 묻는 기능.",
+          "pain": "회의 중 메모와 참여를 동시에 하기 어렵고, 놓친 결정·담당자를 나중에 찾기 힘듦. 리뷰에선 다국어 받아쓰기가 영어로 바뀌는 문제도 지적됨.",
+          "idea": "봇 초대 없이 앱에서 기록해 전사와 결정·액션을 구조화하고 질의 가능하게 함. 무료 옵션 있음.",
+          "notes": []
+        },
+        {
+          "name": "World Model for Agentic Commerce",
+          "rank": "#3",
+          "url": "https://www.producthunt.com/products/gordon-world-model",
+          "tagline": "",
+          "summary": "실제 돈이 오가기 전 AI 쇼핑 에이전트 트래픽을 상점에 재생해 체크아웃 위험을 사전 점검하는 Gordon의 시뮬레이터.",
+          "pain": "에이전트가 사용자가 시키지 않은 물건을 사거나 숨은 수수료·유사 사이트에 속아도 기존 사기 탐지는 차지백 이후에야 학습함.",
+          "idea": "x402·ACP·AP2·UCP·A2A 등 프로토콜과 결제 레일 전반에서 에이전트를 시뮬레이션하고, 52M 실거래로 훈련한 위험 모델(메이커 주장)로 결제 전 점수화해 가격 변경·숨은 수수료·오염된 상품 페이지·유사 결제 사이트 노출을 리포트로 보여줌.",
+          "notes": []
+        },
+        {
+          "name": "NotClass",
+          "rank": "#4",
+          "url": "https://www.producthunt.com/products/notclass",
+          "tagline": "",
+          "summary": "답을 바로 주지 않고 화이트보드에 그려 보이며 스스로 생각하게 만드는 AI 튜터 — 무료 체험, 컴퓨터·태블릿용.",
+          "pain": "설명을 읽으면 이해한 것 같지만 막상 혼자 풀려면 어디서 시작할지 모름.",
+          "idea": "학습자의 말과 스케치에서 이해의 빈틈을 찾아 다음 질문을 던지고, 틀린 가정을 그림으로 실행해 보여줌(예: 로켓을 위로만 쏘면 떨어지는 모습).",
+          "notes": []
+        },
+        {
+          "name": "AI Engineering from Scratch",
+          "rank": "#5",
+          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "tagline": "",
+          "summary": "신경망부터 프로덕션 AI까지 542개 무료 레슨·79개 프로젝트·6권 책으로 직접 만들어 배우는 오픈소스 커리큘럼(MIT).",
+          "pain": "챗봇은 오후에 만들 수 있어도 Enter 후 첫 토큰까지 무슨 일이 일어나는지 설명이 논문·블로그·프레임워크 문서에 흩어져 있음.",
+          "idea": "토크나이저 작성→작은 GPT 훈련→GPU 메모리 대역폭 이해→버그를 고치고 테스트를 돌려야 완료를 주장할 수 있는 코딩 에이전트 제작까지 단계별 실습. 452개 레슨은 브라우저에서 가입 없이 실행 가능.",
+          "notes": []
+        },
+        {
+          "name": "visiongrep",
+          "rank": "#8",
+          "url": "https://www.producthunt.com/products/visiongrep",
+          "tagline": "",
+          "summary": "로컬 CLIP으로 폴더 속 이미지를 텍스트 설명·예시 사진으로 검색해 순위 경로를 돌려주는 Rust CLI — 무료·MIT, 업로드·API 키 없음.",
+          "pain": "코딩 에이전트가 수천 장 사진을 일일이 열면 토큰을 많이 쓰고 컨텍스트가 지저분해짐.",
+          "idea": "로컬 검색으로 후보 경로만 반환하고, 번호 붙은 컨택트 시트로 후보를 한 번에 검토하게 함. Apple Silicon·Linux 사전 빌드 바이너리 제공.",
+          "notes": []
+        },
+        {
+          "name": "Claude Cross-Project Messaging",
+          "rank": "#10",
+          "url": "https://www.producthunt.com/products/claude",
+          "tagline": "",
+          "summary": "Claude 프로젝트끼리 직접 대화해 다른 프로젝트의 최신 기능·승인된 메시지를 현재 대화 안에서 받아오는 베타 기능(Pro·Max·Ultra).",
+          "pain": "제품 리서치·마케팅 전략·런치 콘텐츠가 프로젝트마다 흩어져 필요한 내용을 찾아 복사해 붙이는 수작업이 반복됨.",
+          "idea": "프로젝트 간 직접 질의와 현재 대화 내 답변, 일회성·지속 권한 설정과 프로젝트별 비활성화로 클라이언트 간 정보 섞임을 통제.",
+          "notes": []
+        },
+        {
+          "name": "Conjuro",
+          "rank": "#11",
+          "url": "https://www.producthunt.com/products/conjuro",
+          "tagline": "",
+          "summary": "고객 통화를 기록해 약속을 담당자 있는 작업으로 바꾸고 시간 추적 후 승인된 시간을 청구서에 올리는 도구.",
+          "pain": "통화에서 한 약속이 조용히 밀리고, 일한 시간이 청구서에 닿지 않아 매출이 샘. AI 노트 도구는 요약에서 멈춤.",
+          "idea": "약속→작업→시간→청구까지 한 흐름으로 잇고, Project Wizard가 밀리는 작업과 미청구 항목을 표시. Claude·Codex 등 MCP 도구가 안에서 일하되 변경 전 승인을 받으며, 과금은 좌석이 아닌 활성 프로젝트 단위.",
+          "notes": []
+        }
+      ],
+      "grafts": [
+        "Lanes의 \"지속 목표 계약 + 드리프트 조사 + PR + 지표 회복 검증\"을 CK의 agentic SDLC·관측가능성 툴에 접목 — 단, 댓글에서 지적된 PR 노이즈·지표 노이즈·Lane 간 충돌을 막는 지속 드리프트 임계값과 승인 게이트를 기본값으로 두는 것이 CK식 차별점이며, SRE 면접에서 자율 에이전트 운영 이야기로 쓸 수 있음.",
+        "World Model의 \"실거래 전 에이전트 시뮬레이션 + 사용자 지시와 실제 행동 대조\"를 CK의 AI Security 축에 접목 — 에이전트에게 결제·발송·제출 권한을 줄 때 사전 스트레스테스트와 지시 이탈 탐지를 체크리스트화하면 AI Security 글과 면접 소재가 됨.",
+        "visiongrep의 \"로컬 검색으로 후보만 반환해 토큰·컨텍스트 절약\"을 CK의 에이전트 도구 제작에 접목 — 로그·스크린샷·문서 같은 대용량 자료를 에이전트에 통째로 넣지 않고 로컬 인덱스에서 후보만 추려 주는 패턴은 관측가능성 수집 비용과 보안(업로드 없음)을 동시에 잡음."
+      ]
     }
   ]
 }
